@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DigiBot 2.0 — Curriculum Explorer</title>
+<meta name="description" content="Interactive curriculum explorer for DigiBot 2.0 robotics kit — Framework, Goals, and Lesson Plans">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#0a0e1a;--surface:#111827;--card:#1a2236;--card-hover:#1e2a42;
+--border:#2a3550;--text:#e2e8f0;--text-muted:#8896b3;--accent:#6366f1;
+--accent-glow:rgba(99,102,241,.25);--green:#10b981;--amber:#f59e0b;
+--rose:#f43f5e;--cyan:#22d3ee;--purple:#a78bfa;
+}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}
+.app{max-width:1100px;margin:0 auto;padding:24px 20px 60px}
+
+/* Header */
+.header{text-align:center;padding:48px 0 36px;position:relative}
+.header::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:300px;height:300px;background:radial-gradient(circle,var(--accent-glow),transparent 70%);pointer-events:none;z-index:0}
+.logo{font-size:14px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:12px;position:relative;z-index:1}
+h1{font-size:clamp(28px,5vw,42px);font-weight:800;background:linear-gradient(135deg,#fff,var(--accent),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;position:relative;z-index:1}
+.subtitle{color:var(--text-muted);margin-top:10px;font-size:15px;position:relative;z-index:1}
+
+/* Breadcrumb */
+.breadcrumb{display:flex;align-items:center;gap:8px;padding:14px 20px;background:var(--surface);border:1px solid var(--border);border-radius:12px;margin-bottom:28px;flex-wrap:wrap;font-size:14px}
+.breadcrumb span{color:var(--text-muted)}
+.breadcrumb a{color:var(--accent);cursor:pointer;text-decoration:none;font-weight:500;transition:color .2s}
+.breadcrumb a:hover{color:var(--cyan)}
+.breadcrumb .current{color:var(--text);font-weight:600}
+
+/* Stats bar */
+.stats{display:flex;gap:16px;margin-bottom:28px;flex-wrap:wrap}
+.stat{flex:1;min-width:140px;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 20px;text-align:center}
+.stat-value{font-size:28px;font-weight:800;background:linear-gradient(135deg,var(--accent),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.stat-label{font-size:12px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-top:4px}
+
+/* Module cards */
+.cards{display:grid;gap:18px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;cursor:pointer;transition:all .3s ease;position:relative;overflow:hidden}
+.card:hover{background:var(--card-hover);border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 30px rgba(99,102,241,.12)}
+.card::after{content:'→';position:absolute;right:24px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--accent);opacity:.4;transition:all .3s}
+.card:hover::after{opacity:1;right:20px}
+.card-badge{display:inline-block;padding:4px 12px;border-radius:20px;font-size:11px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:14px}
+.card h3{font-size:20px;font-weight:700;margin-bottom:8px;padding-right:40px}
+.card p{color:var(--text-muted);font-size:14px;line-height:1.6}
+.card-meta{display:flex;gap:16px;margin-top:14px;font-size:12px;color:var(--text-muted)}
+.card-meta span{display:flex;align-items:center;gap:5px}
+
+/* Module colors */
+.mod1{border-left:3px solid var(--amber)}.mod1 .card-badge{background:rgba(245,158,11,.15);color:var(--amber)}
+.mod2{border-left:3px solid var(--purple)}.mod2 .card-badge{background:rgba(167,139,250,.15);color:var(--purple)}
+.mod3{border-left:3px solid var(--green)}.mod3 .card-badge{background:rgba(16,185,129,.15);color:var(--green)}
+.mod4{border-left:3px solid var(--cyan)}.mod4 .card-badge{background:rgba(34,211,238,.15);color:var(--cyan)}
+.mod5{border-left:3px solid var(--rose)}.mod5 .card-badge{background:rgba(244,63,94,.15);color:var(--rose)}
+.mod6{border-left:3px solid #818cf8}.mod6 .card-badge{background:rgba(129,140,248,.15);color:#818cf8}
+
+/* Detail panels */
+.detail-section{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:28px;margin-bottom:20px}
+.detail-section h2{font-size:22px;font-weight:700;margin-bottom:6px}
+.detail-section h4{font-size:15px;font-weight:600;color:var(--accent);margin:18px 0 8px;display:flex;align-items:center;gap:8px}
+.detail-section h4::before{content:'';width:4px;height:16px;background:var(--accent);border-radius:2px;display:inline-block}
+.detail-section p,.detail-section li{font-size:14px;color:var(--text-muted);line-height:1.7}
+.detail-section ul{padding-left:20px;margin:6px 0}
+
+/* Tables */
+.tbl-wrap{overflow-x:auto;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--card);color:var(--accent);text-align:left;padding:10px 14px;font-weight:600;white-space:nowrap}
+td{padding:10px 14px;border-top:1px solid var(--border);color:var(--text-muted)}
+tr:hover td{background:rgba(99,102,241,.04)}
+
+/* Tags */
+.tag{display:inline-block;padding:3px 10px;border-radius:6px;font-size:11px;font-weight:600;margin:2px 4px 2px 0;background:rgba(99,102,241,.12);color:var(--accent)}
+.tag-green{background:rgba(16,185,129,.12);color:var(--green)}
+
+/* Lesson card within goals */
+.lesson-card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px 24px;margin-bottom:12px;cursor:pointer;transition:all .25s}
+.lesson-card:hover{border-color:var(--accent);background:var(--card-hover)}
+.lesson-card h5{font-size:15px;font-weight:600;margin-bottom:4px}
+.lesson-card p{font-size:13px;color:var(--text-muted)}
+
+/* Blockquote */
+.quote{background:var(--card);border-left:3px solid var(--accent);border-radius:0 10px 10px 0;padding:16px 20px;margin:12px 0;font-style:italic;font-size:13px;color:var(--text-muted);line-height:1.7}
+
+/* Step table */
+.step-table td:first-child{font-weight:700;color:var(--accent);width:40px;text-align:center}
+
+/* Back button */
+.back-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 20px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--text);font-size:14px;font-weight:500;cursor:pointer;transition:all .2s;margin-bottom:20px}
+.back-btn:hover{border-color:var(--accent);color:var(--accent)}
+
+/* Fade animation */
+.view{animation:fadeUp .35s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+
+/* Responsive */
+@media(max-width:600px){.app{padding:16px 12px 40px}.card{padding:20px}.detail-section{padding:20px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <div class="logo">DigiBot 2.0</div>
+    <h1>Curriculum Explorer</h1>
+    <p class="subtitle">Framework → Goals → Lesson Plans · 6 Modules · 15 Projects · 20 Classes</p>
+  </header>
+  <div id="breadcrumb" class="breadcrumb"></div>
+  <div id="content"></div>
+</div>
+<script src="curriculum_data.js"></script>
+<script src="curriculum_app.js"></script>
+</body>
+</html>
