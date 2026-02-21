@@ -49,37 +49,40 @@ Key talking points:
 
 ---
 
-## Class 1.2 — Reflection, Inversion, and the NOT Gate
+## Class 1.2 — The NOT Gate & Laser Tripwire Alarm
 
 ### Pre-requisites
-- Working "Wake Up, DigiBot!" setup from Class 1.1
+- Working "Wake Up, DigiBot!" setup from Class 1.1 with Light Sensor on IN1
 - Buzzer available for swap
+- A steady torch or a cheap red laser pointer (Teacher use/supervision)
 
 ### Science Concept (8 min)
-**Topic: Reflection of light; Logic inversion — NOT gate (NCERT Class 8 Ch.16)**
+**Topic: Active-low logic; Inversion and the NOT gate (NCERT Class 8 Ch.16)**
 
-> *"Teacher begins: In the last class, DigiBot's eyes glowed when we shone light on it. But what if we wanted the opposite — eyes glow in the dark, like a night-light? In electronics, there is something called a NOT gate. It flips the signal: if the sensor says ON, the NOT gate makes it OFF, and vice versa. Our logic board has an Invert switch that works exactly like a NOT gate!"*
+> *"Teacher begins: High-tech security systems use laser tripwires. If someone crosses the beam, an alarm sounds! We can build this using our light sensor. But wait — if the laser is shining on the sensor, the sensor says ON. We want the buzzer to be silent when the laser is ON, and to alarm when the laser is OFF (broken beam). In electronics, we use a NOT gate to flip the signal. Our logic board has an Invert switch that works exactly like a NOT gate!"*
 
 Key talking points:
-- Reflection: light hits a surface → bounces back (draw incident ray & reflected ray)
-- NOT gate truth table: Input 0 → Output 1; Input 1 → Output 0
+- Active-low logic: the system triggers when the signal is broken or removed
+- NOT gate truth table: Input 0 (Dark) → Output 1 (Alarm); Input 1 (Light) → Output 0 (Silent)
 - The Invert switch on the logic board implements a hardware NOT gate
 
 ### Physical Build (17 min)
-**Modification of Project 1: Night-Light DigiBot**
+**Project 3: Laser Tripwire Alarm *(New)***
 
 | Step | Action |
 |------|--------|
-| 1 | Keep the same wiring as Class 1.1 |
-| 2 | Flip the **Invert switch** for OUT1 |
-| 3 | Observe: LED eyes now glow when sensor is in the dark |
-| 4 | Swap LED eyes for Buzzer on OUT1 → this becomes **Project 3: Morning Alarm** |
-| 5 | Place DigiBot facing a window; adjust sensitivity so sensor triggers only with strong sunlight |
+| 1 | Keep the Light Sensor → IN1 wiring from Class 1.1 |
+| 2 | Swap the LED eyes for the **Buzzer** on OUT1 |
+| 3 | Place a steady torch or laser pointer across the table, aiming directly at the Light Sensor |
+| 4 | Turn on the robot. The buzzer should be sounding loudly! |
+| 5 | Flip the **Invert switch** for OUT1 to ON |
+| 6 | Observe: The buzzer immediately stops because the NOT gate flipped the "1" (Light) to a "0" (Silent) |
+| 7 | **Test the Alarm:** Slide your hand between the torch and the sensor to break the beam! |
 
 ### Outcome (5 min)
-- **What you see:** With Invert ON, LED eyes glow in the dark. With Buzzer swapped in, DigiBot buzzes when sunlight arrives — a morning alarm!
-- **Science link:** The Invert switch acts as a NOT gate, demonstrating digital logic using only hardware.
-- **Journal prompt:** "Draw the NOT gate truth table. Write what the Invert switch does in your own words."
+- **What you see (and hear):** When the light beam is unbroken, the robot is silent. When a "thief" breaks the beam, the sensor reads Dark (0), the NOT gate flips it to ON (1), and the buzzer sounds!
+- **Science link:** The Invert switch demonstrates digital logic inversion (NOT gate) to create an active-low security system.
+- **Discussion:** "Our tripwire works, but we need a separate torch to shine the light. What if the robot could shine its *own invisible* light and look for the reflection instead?" (Preview of Class 1.3)
 
 ---
 

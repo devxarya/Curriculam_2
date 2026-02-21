@@ -22,7 +22,7 @@ Teach students that **infrared light** (a form of light invisible to the human e
 
 ### Kit Projects
 - **Project 1 — Wake Up, DigiBot!** — LED eyes glow when light is detected by the LDR.
-- **Project 3 — Morning Alarm** — Buzzer sounds when sunlight falls on the light sensor.
+- **Project 3 — Laser Tripwire Alarm *(New)*** — Buzzer sounds when a light beam to the sensor is broken (Active-low logic via Invert switch).
 - **Project 4 — Light Follower Bot** — Robot moves towards light using the LDR and Link switch.
 
 ### Policy Alignment

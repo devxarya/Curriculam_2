@@ -36,11 +36,11 @@ Light Sensor (LDR) · Distance/IR Sensor · LED Eyes · Logic Board · Buzzer ·
 |---|----------|------|-------------|
 | 1.1 | Science of Light | Theory | How does light travel? What is reflection? What is infrared light? Shine a torch to show straight-line travel. |
 | 1.2 | Wake Up, DigiBot! | Build | Connect light sensor → IN1, LED eyes → OUT1. Observe LEDs glow when torch shines on sensor. |
-| 1.3 | Morning Alarm | Build | Connect light sensor → IN1, Buzzer → OUT1. Place DigiBot near a window — buzzer sounds at sunrise. |
+| 1.3 | Laser Tripwire Alarm *(New)* | Build | Light sensor → IN1, Buzzer → OUT1. Invert switch ON. Buzzer sounds when laser/torch beam is broken! |
 | 1.4 | Light Follower Bot | Build + Move | Add motors + castor wheel + Link switch. Robot follows a flashlight across the room. |
 
 ### Challenge Card (Take-Home)
-> *"Can you make DigiBot's eyes glow ONLY when it is dark? Hint: What does the Invert switch do?"*
+> *"Can you make a tripwire that turns ON a light instead of a buzzer when someone walks past? What needs to change?"*
 
 ---
 
