@@ -879,3 +879,466 @@ Ans: Please adjust the sensitivity of your sensor using the blue screw on the se
 Ans: Please check the non-invert switch setting 
 
 —
+
+### DC Fan
+
+* A small DC fan is an output module that can be used to blow air. It works similarly to a motor — when power is applied, the blades spin and push air forward. 
+* The fan can be connected directly to the logic board's output port using a 2-pin connector, just like the buzzer or LED eyes.
+* Working: The fan has a small DC motor inside. When powered, the motor spins the blades, which push air forward. This creates airflow that you can feel. It is commonly used in ventilation systems, cooling devices, and exhaust systems.
+
+—
+
+### Flame sensor description:
+
+* A flame sensor is used to detect fire or flames nearby. It has a small infrared (IR) detector that can sense the IR radiation emitted by a flame. When it detects a flame, the sensor sends a signal to the logic board.
+* When fire is burning, it gives off invisible infrared light (IR radiation). The flame sensor has a special part that can detect this IR light. When it detects fire, the sensor sends a signal to the logic board, and the indicator LED turns on. There is also a potentiometer on the top that can be used to set the sensitivity — how close the fire needs to be before the sensor reacts.
+* This sensor is used in fire alarm systems, safety automation, and fire suppression projects. It helps your robot "see" fire without touching it!
+
+—
+
+### MQ135 Air Quality / Gas sensor description:
+
+* The MQ135 is a gas sensor that detects harmful gases and air pollution. It can sense gases like CO₂, ammonia (NH₃), alcohol vapours, benzene, smoke, and other pollutants in the air.
+* Working: The sensor has a special coating of tin-dioxide (SnO₂) on its sensing element. When gas molecules touch this coating, the electrical resistance changes. More gas means lower resistance, which means more current flows. This change in current is what triggers the sensor.
+* There is a potentiometer on the top to adjust sensitivity — how much gas needs to be present before the sensor triggers.
+* This sensor is used in air quality monitoring, pollution detection, and automated ventilation projects. It helps your robot "smell" the air!
+
+—
+
+
+# Task D: Make DigiBot sense the Environment
+
+## Project 11: Timed Alarm Bot
+
+In this project, we will use the NE555 Timer module to create an alarm that beeps at regular intervals. The NE555 timer generates signals automatically without any external sensor input — it creates its own timing pulses. This is a great introduction to how timers work in electronics and everyday devices like alarm clocks and traffic lights.
+—
+
+#### What is required for this project?
+
+For this project gather the following things from the kit.
+
+1. Baseboard
+2. Logic board
+3. Battery pack
+4. NE555 Timer module
+5. Buzzer
+6. LED eyes
+7. Connecting wires
+8. Stand bits
+
+—
+
+#### How to assemble this project?
+
+For assembling this project follow these steps:
+
+1. Put 4 stand bits below the baseboard.
+2. Place the NE555 Timer module on Sensor Dock 1.
+3. Mount the logic board in the middle of the baseboard.
+4. Place the buzzer on Sensor Dock 2.
+
+—
+
+#### How to connect the logic board in this project?
+
+Do the following connections on the logic board.
+
+1. Connect the NE555 Timer module to the IN1 port using a 3-pin wire.
+2. Connect the buzzer to OUT1 port.
+3. Connect LED eyes to OUT2 port.
+4. Enable the Link switch so both outputs are driven by the timer.
+5. Keep both output switches at non-invert position.
+6. Connect the battery pack to the power port.
+
+—
+
+#### How to use this robot or How to test this robot?
+
+1. Switch on the logic board.
+2. The power LED on the logic board should glow indicating the board is ON.
+3. The NE555 Timer will generate regular pulses automatically.
+4. The buzzer will beep and LED eyes will flash at regular intervals.
+5. You can adjust the timing by turning the blue screw on the NE555 module — this changes how fast or slow the pulses are.
+
+—
+
+#### FAQ on project 11
+
+Ques: The buzzer is continuously beeping without any pause?
+Ans: Adjust the blue screw (potentiometer) on the NE555 Timer module. Turn it slowly until you get a regular on-off pattern. If it still does not work, check that the Link switch is enabled and both switches are at non-invert.
+
+Ques: The LED eyes are not blinking?
+Ans: Check that the LED eyes are connected to OUT2 and the Link switch is enabled. Also verify the battery pack has charge.
+
+—
+
+## Project 12: Air Quality Monitor
+
+In this project, DigiBot will learn to "smell" the air! We will use the MQ135 gas sensor to detect harmful gases and air pollution. When the sensor detects bad air quality, the buzzer will sound an alarm and the LED eyes will glow — just like the air quality monitors used in smart buildings and cities.
+—
+
+#### What is required for this project?
+
+For this project gather the following things from the kit.
+
+1. Baseboard
+2. Logic board
+3. Battery pack
+4. MQ135 Gas sensor
+5. Buzzer
+6. LED eyes
+7. Connecting wires
+8. Stand bits
+
+—
+
+#### How to assemble this project?
+
+For assembling this project follow these steps:
+
+1. Put 4 stand bits below the baseboard for a stable base.
+2. Mount the MQ135 gas sensor on Sensor Dock 1.
+3. Place the logic board in the middle of the baseboard.
+4. Mount the buzzer on Sensor Dock 2.
+
+—
+
+#### How to connect the logic board in this project?
+
+Do the following connections on the logic board.
+
+1. Connect the MQ135 gas sensor to the IN1 port using a 3-pin wire.
+2. Connect the buzzer to OUT1 port.
+3. Connect LED eyes to OUT2 port.
+4. Enable the Link switch so both buzzer and LED are triggered together.
+5. Keep both output switches at non-invert position.
+6. Connect the battery pack to the power port.
+
+—
+
+#### How to use this robot or How to test this robot?
+
+1. Switch on the logic board.
+2. The power LED on the logic board should glow indicating the board is ON.
+3. Wait about 30 seconds for the MQ135 sensor to warm up.
+4. Now test 4 different pollutants to see the same sensor detect them all!
+5. TEST 1 — Agarbatti (incense): Teacher lights one incense stick and holds it about 10 cm from the sensor. The smoke contains carbon monoxide and particulates.
+6. TEST 2 — Hand sanitizer: Squeeze a drop onto your palm and hold your open hand near the sensor. This releases alcohol vapour.
+7. TEST 3 — Your breath: Blow slowly and gently toward the sensor from about 5 cm. Your breath contains CO₂.
+8. TEST 4 — Nail polish remover: Dab a cotton ball with nail polish remover (acetone) and hold it near the sensor. This releases chemical fumes.
+9. For each test, notice the buzzer sounding and LED eyes glowing when the sensor detects the gas.
+10. Move the gas source away and everything should stop.
+11. Adjust sensitivity using the blue screw (potentiometer) on the sensor.
+12. Fill your Pollutant Log Sheet: write down which pollutants triggered the sensor and how fast.
+
+—
+
+#### FAQ on project 12
+
+Ques: The sensor is not reacting to anything?
+Ans: The MQ135 sensor needs about 30 seconds to warm up after powering on. Wait and try again. Also adjust the blue screw to increase sensitivity. Make sure you are using a strong enough gas source (acetone or alcohol vapour works well).
+
+Ques: The buzzer is continuously beeping even with clean air?
+Ans: The sensor might be too sensitive. Turn the blue screw slowly to reduce sensitivity until the buzzer stops in clean air. Also make sure there are no strong smells nearby.
+
+—
+
+## Project 13: Smart Ventilation System
+
+In this project, we will take the air quality monitor one step further. Instead of just an alarm, DigiBot will automatically turn on a real fan when it detects bad air! You will actually feel the breeze. This is exactly how smart ventilation systems work in real buildings — when air quality drops, exhaust fans turn on automatically.
+—
+
+#### What is required for this project?
+
+For this project gather the following things from the kit.
+
+1. Baseboard
+2. Logic board
+3. Battery pack
+4. MQ135 Gas sensor
+5. DC Fan
+6. LED eyes
+7. Connecting wires
+8. Stand bits
+
+—
+
+#### How to assemble this project?
+
+For assembling this project follow these steps:
+
+1. Keep the setup from Project 12 — MQ135 on Sensor Dock 1.
+2. Replace the buzzer with the DC fan on OUT1.
+3. Keep LED eyes connected to OUT2.
+
+—
+
+#### How to connect the logic board in this project?
+
+Do the following connections on the logic board.
+
+1. Connect the MQ135 gas sensor to the IN1 port using a 3-pin wire.
+2. Connect the DC fan to OUT1 port.
+3. Connect LED eyes to OUT2 port.
+4. Enable the Link switch so both fan and LED are triggered by the sensor.
+5. Keep both output switches at non-invert position.
+6. Connect the battery pack to the power port.
+
+—
+
+#### How to use this robot or How to test this robot?
+
+1. Switch on the logic board.
+2. Wait about 30 seconds for the MQ135 sensor to warm up.
+3. Blow gently on the MQ135 sensor or hold an acetone-soaked cotton ball near it.
+4. When gas is detected, the fan will spin and you will feel real airflow! The LED eyes will also glow.
+5. Move the gas source away — the fan stops and LEDs turn off.
+6. Adjust sensitivity using the blue screw on the MQ135 sensor.
+
+—
+
+#### FAQ on project 13
+
+Ques: The fan is not spinning?
+Ans: Check that the fan is connected to OUT1 with a 2-pin connector. Verify the Link switch is enabled. Also check that the MQ135 sensor is properly triggered (LED on the sensor should glow when gas is detected).
+
+Ques: Can I make the fan run all the time and stop only when gas is detected?
+Ans: Yes! Use the Invert switch on OUT1. This will make the fan run in clean air and stop when gas is detected — useful for a sealed room where you want to keep pollutants out.
+
+—
+
+
+# Task E: Make DigiBot detect Fire and stay safe
+
+
+## Project 14: Fire Alarm Bot
+
+In this project, DigiBot will learn to detect fire! We will use a flame sensor that can sense the invisible infrared (IR) radiation given off by fire. When the sensor detects a flame, the buzzer will sound a loud alarm and the LED eyes will glow red. This is exactly how fire alarm systems work in buildings, malls, and offices!
+—
+
+#### What is required for this project?
+
+For this project gather the following things from the kit.
+
+1. Baseboard
+2. Logic board
+3. Battery pack
+4. Flame sensor
+5. Buzzer
+6. LED eyes
+7. Connecting wires
+8. Stand bits
+9. A small candle and lighter (TEACHER USE ONLY)
+
+—
+
+#### How to assemble this project?
+
+For assembling this project follow these steps:
+
+1. Put 4 stand bits below the baseboard for a stable base.
+2. Mount the flame sensor on Sensor Dock 1, facing outward.
+3. Place the logic board in the middle of the baseboard.
+4. Mount the buzzer on Sensor Dock 2.
+5. Mount LED eyes on the front of DigiBot.
+
+—
+
+#### How to connect the logic board in this project?
+
+Do the following connections on the logic board.
+
+1. Connect the flame sensor to the IN1 port using a 3-pin wire.
+2. Connect the buzzer to OUT1 port.
+3. Connect LED eyes to OUT2 port.
+4. Enable the Link switch so both buzzer and LED are triggered by the flame sensor.
+5. Keep both output switches at non-invert position.
+6. Connect the battery pack to the power port.
+
+—
+
+#### How to use this robot or How to test this robot?
+
+1. Switch on the logic board.
+2. The power LED on the logic board should glow indicating the board is ON.
+3. Ask the teacher to light a small candle.
+4. Slowly bring the lit candle about 15 cm from the flame sensor.
+5. When the sensor detects the flame, the buzzer will sound and LED eyes will glow — fire alarm activated!
+6. Move the candle away and the alarm should stop.
+7. Adjust sensitivity using the blue screw on the flame sensor — this sets how close the flame needs to be.
+
+—
+
+#### FAQ on project 14
+
+Ques: The alarm is not triggering even when the candle is close?
+Ans: Adjust the sensitivity using the blue screw on the flame sensor. Make sure the flame sensor is facing the candle directly. The sensor detects IR radiation, so the flame needs to be in its line of sight.
+
+Ques: The alarm is continuously going off without any fire?
+Ans: The sensor might be too sensitive or picking up IR from sunlight or a heater. Turn the blue screw to reduce sensitivity. Also try using the project indoors away from direct sunlight.
+
+—
+
+## Project 15: Smart Emergency Switch
+
+In this project, we will learn about relays and how they are used in emergency systems. A relay is like a remote-controlled switch — a small signal from the sensor controls a bigger switch that can turn devices ON or OFF. We will use the flame sensor to detect fire and the relay to automatically CUT POWER to a connected device — simulating an emergency shut-off system.
+—
+
+#### What is required for this project?
+
+For this project gather the following things from the kit.
+
+1. Baseboard
+2. Logic board
+3. Battery pack
+4. Flame sensor
+5. 5V Relay module
+6. Buzzer
+7. Connecting wires
+8. Stand bits
+9. A small candle and lighter (TEACHER USE ONLY)
+
+—
+
+#### How to assemble this project?
+
+For assembling this project follow these steps:
+
+1. Keep the flame sensor on Sensor Dock 1 from previous project.
+2. Place the relay module nearby on the baseboard.
+3. Place the logic board in the middle of the baseboard.
+
+—
+
+#### How to connect the logic board in this project?
+
+Do the following connections on the logic board.
+
+1. Connect the flame sensor to the IN1 port using a 3-pin wire.
+2. Connect the relay module to OUT1 port.
+3. Switch setting: Unlink, and use Invert switch on OUT1.
+4. Connect the buzzer to the relay's normally-closed (NC) output terminals. The relay acts as a switch for the buzzer's power — when relay is closed, buzzer has power.
+5. Connect the battery pack to the power port.
+
+—
+
+#### How to use this robot or How to test this robot?
+
+1. Switch on the logic board.
+2. You should hear the buzzer buzzing — this means the relay is in its normal position (closed) and the buzzer has power.
+3. Ask the teacher to bring a lit candle near the flame sensor.
+4. When fire is detected, the Invert switch makes the relay OPEN — cutting power to the buzzer, which stops.
+5. This simulates an emergency shut-off: fire detected → power cut to device!
+6. Remove the candle and the buzzer resumes — the system goes back to normal.
+
+—
+
+#### FAQ on project 15
+
+Ques: The buzzer is not buzzing at all, even without fire?
+Ans: Check that the buzzer is connected to the relay's NC (normally-closed) terminals, not the NO (normally-open) terminals. Also verify the Invert switch is enabled on OUT1 and the switch is set to Unlink.
+
+Ques: The relay is not clicking when fire is detected?
+Ans: Adjust the flame sensor sensitivity. Make sure the relay is connected to OUT1 and the flame sensor to IN1. Check battery pack charge.
+
+—
+
+## Project 16: Fire Extinguisher and Redundant Fire System
+
+This is the most advanced project in the entire DigiBot course! In Stage A, we will build a fire extinguisher bot that sprays water on a fire when the flame sensor detects it. In Stage B, we will add the MQ135 gas sensor to create a redundant fire detection system — two different sensors detecting the same danger through different science. This is exactly how real buildings protect people from fire!
+—
+
+#### What is required for this project?
+
+For this project gather the following things from the kit.
+
+1. Baseboard
+2. Logic board
+3. Battery pack
+4. Flame sensor
+5. MQ135 Gas sensor
+6. Water pump
+7. Buzzer
+8. Connecting wires
+9. Water pipe
+10. Bowl of water
+11. Stand bits
+12. A small candle and lighter (TEACHER USE ONLY)
+
+—
+
+#### How to assemble this project? (Stage A: Fire Extinguisher Bot)
+
+For assembling Stage A follow these steps:
+
+1. Put 4 stand bits below the baseboard for a stable base.
+2. Mount the flame sensor on Sensor Dock 1, facing outward toward the candle area.
+3. Place the logic board in the middle of the baseboard.
+4. Fill a bowl with water and place it near DigiBot.
+5. Put the water pump in the bowl of water.
+6. Connect the water pipe to the water pump outlet. Point the pipe toward the candle area.
+7. Place another bowl or use a sink to catch water.
+
+—
+
+#### How to connect the logic board in this project? (Stage A)
+
+Do the following connections on the logic board.
+
+1. Connect the flame sensor to the IN1 port using a 3-pin wire.
+2. Connect the water pump to OUT1 port.
+3. Connect the buzzer to OUT2 port.
+4. Enable the Link switch so both water pump and buzzer are triggered by the flame sensor.
+5. Keep both output switches at non-invert position.
+6. Connect the battery pack to the power port.
+
+—
+
+#### How to use Stage A?
+
+1. Switch on the logic board.
+2. Ask the teacher to light a candle about 15 cm from the flame sensor.
+3. When the sensor detects the flame, the water pump will spray water toward the fire AND the buzzer will sound an alarm!
+4. The water should help extinguish the candle.
+5. Once the fire is out and no more IR radiation is detected, the pump stops and the buzzer goes silent.
+6. Keep water away from the logic board and battery pack!
+
+—
+
+#### How to modify for Stage B? (Redundant Fire Detection)
+
+To add redundancy, modify the setup:
+
+1. Keep the flame sensor on Sensor Dock 1.
+2. Add the MQ135 gas sensor on Sensor Dock 2.
+3. Connect flame sensor to IN1 port.
+4. Connect MQ135 to IN2 port.
+5. Connect water pump to OUT1 port (driven by flame sensor).
+6. Connect buzzer to OUT2 port (driven by MQ135).
+7. Switch to Unlink mode. Each sensor now drives its own output independently.
+8. Keep both output switches at non-invert position.
+
+—
+
+#### How to test Stage B?
+
+1. Switch on the logic board. Wait 30 seconds for MQ135 to warm up.
+2. Test 1: Teacher lights candle near flame sensor → water pump sprays water (fire suppression!). Buzzer may or may not sound depending on smoke.
+3. Test 2: Blow on MQ135 sensor → buzzer sounds (smoke alarm!) but water pump does not activate.
+4. Test 3: Candle near both sensors → BOTH water pump AND buzzer activate together! Full safety response!
+5. This is OR logic at the system level: either sensor detecting danger triggers its part of the safety system.
+
+—
+
+#### FAQ on project 16
+
+##### Ques: Water pump is not spraying water?
+Ans: Make sure the water pump is fully submerged in water. Check that the pump is connected to OUT1 and the flame sensor to IN1. In Stage A, verify the Link switch is enabled. In Stage B, verify you are in Unlink mode and the flame sensor is triggering (LED on sensor should glow).
+
+##### Ques: In Stage B, the buzzer is not sounding when I blow on the MQ135?
+Ans: The MQ135 needs about 30 seconds to warm up. Wait and try again. Also adjust the blue screw on the MQ135 to increase sensitivity. Make sure MQ135 is connected to IN2 and buzzer to OUT2 in Unlink mode.
+
+##### Ques: What is OR logic?
+Ans: OR logic means "if this happens OR that happens, then do something." In our project, if the flame sensor detects fire OR the MQ135 detects smoke, the safety system activates. It's like having two guards watching for danger — if either one spots trouble, they raise the alarm!
+
+—

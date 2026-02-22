@@ -1,6 +1,6 @@
 # DigiBot 2.0 — Curriculum Framework
 
-> A **6-Module syllabus** that organizes the DigiBot 2.0 kit's 15 projects into science-themed learning paths. Each module is designed for 3–4 classes of 30 minutes each.
+> A **6-Module syllabus** that organizes the DigiBot 2.0 kit's 16 projects into science-themed learning paths. Each module is designed for 3–4 classes of 30 minutes each.
 
 ---
 
@@ -12,8 +12,8 @@
 | 2 | The Physics of Sound & Timing | Class 8: Sound, Frequency | NE555 Timer, Buzzer, Distance Sensor | 3 |
 | 3 | Motion, Force & Mechanics | Class 7 & 8: Motion, Force | DC Motors ×2, Castor Wheel, IR Sensors | 4 |
 | 4 | Water, Conductivity & Circuits | Class 6 & 8: Circuits, Conductivity | Water Sensor, Water Pump, Buzzer | 3 |
-| 5 | Heat, Fire & Safety Automation | Class 7 & 8: Combustion, Heat | Flame Sensor, 5V Relay, Buzzer | 3 |
-| 6 | Environmental Science & Air Quality | Class 8: Air Pollution | MQ135 Gas Sensor, Relay, LED Eyes | 3 |
+| 5 | Environmental Science & Air Quality | Class 8 & 7: Pollution, Monitoring | MQ135 Gas Sensor, DC Fan, Buzzer, LED Eyes | 3 |
+| 6 | Heat, Fire & Safety Automation | Class 7 & 8: Combustion, Heat | Flame Sensor, MQ135, 5V Relay, Water Pump | 3 |
 | | | | **Total** | **20** |
 
 ---
@@ -84,13 +84,13 @@ DC Motors ×2 · Motor T mounts · Tyres · Castor Wheel · Distance Sensors ×2
 
 | # | Activity | Type | Description |
 |---|----------|------|-------------|
-| 3.1 | How Do Things Move? | Theory | Speed = Distance ÷ Time. How does differential drive (two motors at different speeds) cause turning? |
-| 3.2 | Pet Me, Please! | Build + Move | Two distance sensors → IN1/IN2, Two motors → OUT1/OUT2. Hand gestures steer robot left/right. |
-| 3.3 | Line Follower Robot | Build + Move | Two IR sensors (vertical) detect black tape on white floor. Robot follows the track autonomously. |
-| 3.4 | Cliff Avoider Bot | Build + Move | Two IR sensors detect table edge; reversed connections make robot turn away from the cliff. |
+| 3.1 | How Motors Work | Theory + Build | Geared DC motors, speed, torque, forward/backward. One-sensor drive bot with motor flip experiment. |
+| 3.2 | Pet Me, Please! | Build + Move | Two distance sensors → two motors (Unlink). Hand gestures steer robot via differential drive. |
+| 3.3 | Line Follower Robot | Build + Move | Same hardware, sensors rotated downward. IR reflection on black vs white surfaces. |
+| 3.4 | Cliff Avoider Bot | Build + Move (Capstone) | Hardest project: reversed wiring + correct sensor placement + turning logic — all combined. |
 
 ### Challenge Card (Take-Home)
-> *"When you remove your left hand from the Pet Me robot, which motor keeps spinning? Which direction does the robot turn? Draw a diagram."*
+> *"Flip your Motor T mounts upside down and run the Line Follower. What happens? Can you also make the Cliff Avoider drive backward off the table instead of away from it?"*
 
 ---
 
@@ -119,35 +119,7 @@ Water/Moisture Sensor · Water Pump · Buzzer · Distance Sensor · LED Eyes · 
 
 ---
 
-## Module 5: Heat, Fire & Safety Automation
-**Duration:** 3 classes × 30 min | **Age Group:** 10–14
-
-### Policy Alignment
-- **NEP 2020 §4.23:** Knowledge of critical safety issues facing communities
-- **NCERT Class 7 Ch.4:** Heat — Transfer by radiation, convection, conduction
-- **NCERT Class 8 Ch.6:** Combustion & Flame — fire produces heat and light
-- **ATL Handbook:** Maker/Post-Tinker level — students build safety solutions
-
-### Kit Components Used
-Flame Sensor · 5V Relay Module · Buzzer · LED Eyes · Logic Board · Battery Pack
-
-### Activities & Challenge Cards
-
-| # | Activity | Type | Description |
-|---|----------|------|-------------|
-| 5.1 | What is Heat Radiation? | Theory | Fire emits infrared radiation. Flame sensor detects this IR. Explain radiation vs conduction vs convection. |
-| 5.2 | Fire Alarm Bot *(New)* | Build | Flame sensor → IN1, Buzzer → OUT1, LED eyes → OUT2 (Link). When candle flame is detected, alarm sounds. |
-| 5.3 | Smart Emergency Switch *(New)* | Build | Flame sensor → IN1, Relay → OUT1 (Invert). Relay is normally closed; on fire detection, relay opens and cuts off the connected device. Students learn safe switching and electrical isolation. |
-
-### Challenge Card (Take-Home)
-> *"Why does the relay use 5V from DigiBot's logic board but can safely control a 12V or 220V device? Draw a circuit showing the isolation."*
-
-### ⚠️ Safety Note
-Flame sensor projects **must only use a small candle under teacher supervision**. The relay demonstration uses only the 5V logic-level output; no AC mains are connected. Discuss fire safety rules from NCERT and real-world fire alarm systems.
-
----
-
-## Module 6: Environmental Science & Air Quality
+## Module 5: Environmental Science & Air Quality
 **Duration:** 3 classes × 30 min | **Age Group:** 10–14
 
 ### Policy Alignment
@@ -157,18 +129,46 @@ Flame sensor projects **must only use a small candle under teacher supervision**
 - **ATL Handbook:** Innovation solving community problems — air quality monitoring
 
 ### Kit Components Used
-MQ135 Air Quality Sensor · 5V Relay Module · Buzzer · LED Eyes · Logic Board · Battery Pack
+MQ135 Air Quality Sensor · DC Fan · Buzzer · LED Eyes · Logic Board · Battery Pack
 
 ### Activities & Challenge Cards
 
 | # | Activity | Type | Description |
 |---|----------|------|-------------|
-| 6.1 | What Pollutes Our Air? | Theory | Name pollutants: CO₂, NO₂, SO₂, smoke. How does the MQ135 sensor detect them? SnO₂ resistance changes. |
-| 6.2 | Air Quality Monitor *(New)* | Build | MQ135 → IN1, Buzzer → OUT1, LED eyes → OUT2 (Link). Blow near sensor or hold nail polish remover nearby — alarm triggers. |
-| 6.3 | Smart Ventilation Alert *(New)* | Build | MQ135 → IN1, Relay → OUT1. When gas concentration is high, relay activates an external fan (simulated with buzzer). Students learn automated environmental control. |
+| 5.1 | Pollutant Testing Lab | Theory + Build | Test 4 real pollutants (agarbatti smoke, hand sanitizer, breath CO₂, nail polish remover). MQ135 sensor detects them all! Students fill a Pollutant Log Sheet. |
+| 5.2 | Smart Ventilation | Build | MQ135 → IN1, DC fan → OUT1, LED eyes → OUT2 (Link). Real fan blows air when gas detected — automated ventilation! |
+| 5.3 | Air Quality Patrol | Field Investigation | Carry DigiBot to different school locations. Use the potentiometer knob to find the trigger point at each spot. Count ridges to get a Pollution Score. Rank locations and draw an Air Quality Map. |
 
 ### Challenge Card (Take-Home)
 > *"List 5 sources of air pollution in your home or school. For each, say whether the MQ135 sensor could detect it and why."*
+
+---
+
+## Module 6: Heat, Fire & Safety Automation
+**Duration:** 3 classes × 30 min | **Age Group:** 10–14
+
+### Policy Alignment
+- **NEP 2020 §4.23:** Knowledge of critical safety issues facing communities
+- **NCERT Class 7 Ch.4:** Heat — Transfer by radiation, convection, conduction
+- **NCERT Class 8 Ch.6:** Combustion & Flame — fire produces heat and light
+- **ATL Handbook:** Maker/Post-Tinker level — students build safety solutions
+
+### Kit Components Used
+Flame Sensor · MQ135 Gas Sensor · 5V Relay Module · Water Pump · Buzzer · LED Eyes · Logic Board · Battery Pack
+
+### Activities & Challenge Cards
+
+| # | Activity | Type | Description |
+|---|----------|------|-------------|
+| 6.1 | What is Heat Radiation? | Theory + Build | Fire emits IR radiation. Flame sensor detects IR. Build a fire alarm bot (P14). |
+| 6.2 | Safe Switching & Emergency | Theory + Build | Relay deep-dive: electromagnet, isolation, NC/NO. Flame sensor → relay emergency switch (P15). |
+| 6.3 | Fire Suppression & Redundancy | Build (Capstone) | Stage A: Fire Extinguisher Bot — flame sensor triggers water pump to spray water on fire. Stage B: Add MQ135 for redundant detection using OR logic (P16). |
+
+### Challenge Card (Take-Home)
+> *"Why does the relay use 5V from DigiBot's logic board but can safely control a 12V or 220V device? Draw a circuit showing the isolation."*
+
+### ⚠️ Safety Note
+Flame sensor projects **must only use a small candle under teacher supervision**. The relay demonstration uses only the 5V logic-level output; no AC mains are connected. Discuss fire safety rules from NCERT and real-world fire alarm systems.
 
 ---
 
@@ -194,7 +194,7 @@ Following NEP 2020's emphasis on **formative assessment over summative exams**:
 | 5–7 | Module 2: Sound & Timing | 3 | 7 |
 | 8–11 | Module 3: Motion & Mechanics | 4 | 11 |
 | 12–14 | Module 4: Water & Conductivity | 3 | 14 |
-| 15–17 | Module 5: Heat & Safety | 3 | 17 |
-| 18–20 | Module 6: Environment & Air | 3 | 20 |
+| 15–17 | Module 5: Environment & Air Quality | 3 | 17 |
+| 18–20 | Module 6: Heat, Fire & Safety | 3 | 20 |
 
 > **Note:** 1 class per week at 30 minutes. Schools with 2 periods/week can complete the curriculum in 10 weeks.

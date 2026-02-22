@@ -67,7 +67,7 @@ Key talking points:
 - The Invert switch on the logic board implements a hardware NOT gate
 
 ### Physical Build (17 min)
-**Project 3: Laser Tripwire Alarm *(New)***
+**Project 2: Laser Tripwire Alarm *(New)***
 
 | Step | Action |
 |------|--------|
@@ -86,23 +86,24 @@ Key talking points:
 
 ---
 
-## Class 1.3 — Infrared Light and Distance Detection
+## Class 1.3 — Sensor Calibration & the Light Follower Bot
 
 ### Pre-requisites
-- Distance/IR sensor, light sensor, motors ×2, motor T mounts, castor wheel, tyres
+- Working Laser Tripwire setup from Class 1.2 (Light Sensor on IN1)
+- Motors ×2, motor T mounts, tyres, castor wheel
 
-### Science Concept (7 min)
-**Topic: Infrared light — invisible light beyond red (NCERT Class 8 Ch.16)**
+### Science Concept (5 min)
+**Topic: Calibration and sensitivity — precision in science (NCERT Class 8: Measurement)**
 
-> *"Teacher begins: Not all light is visible! Beyond the red end of the rainbow, there is a kind of light our eyes cannot see — infrared (IR) light. Your TV remote uses IR. The distance sensor on DigiBot has two tiny parts: one *sends* invisible IR light, and the other *catches* it when it bounces back from an object. This is the same physics as reflection, but with IR instead of visible light."*
+> *"Teacher begins: Even real scientists must calibrate their instruments before taking readings. In our tripwire alarm, the sensor had to tell the difference between 'torch shining on it' and 'beam broken'. But what if the room is bright? It might get confused! The blue screw on your sensor is a calibration tool — it sets the threshold between ON and OFF. Today we'll learn to calibrate properly, then build a robot that follows light!"*
 
 Key talking points:
-- Electromagnetic spectrum: visible light is only a small part
-- IR sensor = IR emitter + IR receiver (phototransistor)
-- Potentiometer adjusts detection range (sensitivity)
+- Calibration = adjusting an instrument to give accurate readings
+- Sensitivity threshold: the boundary between ON and OFF
+- Precision matters in both science labs and robotics
 
 ### Physical Build (18 min)
-**Project 4: Light Follower Bot (Assembly)**
+**Project 3: Light Follower Bot (Assembly + Calibration)**
 
 | Step | Action |
 |------|--------|
@@ -114,38 +115,48 @@ Key talking points:
 | 6 | Connect light sensor → IN1 |
 | 7 | Enable **Link switch** (both motors from one sensor) |
 | 8 | Connect battery pack → Power port |
+| 9 | **Calibration:** Disconnect motors first. Shine torch at 5 cm, 15 cm, 30 cm — adjust blue screw until sensor LED activates only at desired distance. Reconnect motors. |
 
-### Outcome (5 min)
+### Outcome (7 min)
 - **What you see:** Flash a torch at the light sensor → both motors spin → DigiBot moves forward. Remove torch → motors stop.
-- **Science link:** Light energy → electrical signal → motor rotation. The Link switch connects both outputs to a single input, demonstrating parallel output control.
+- **Science link:** Light energy → electrical signal → motor rotation. The Link switch connects both outputs to a single input. Calibration ensures the sensor responds only to the torch, not to ambient room light.
 - **Challenge:** "Try leading DigiBot across the room using only a flashlight!"
 
 ---
 
-## Class 1.4 — Light Follower: Calibration & Free Play
+## Class 1.4 — Infrared Light, Distance Detection & Free Play
 
 ### Pre-requisites
 - Fully assembled Light Follower Bot from Class 1.3
+- Distance/IR sensor available
 
-### Science Concept (5 min)
-**Topic: Calibration and sensitivity — precision in science (NCERT Class 8: Measurement)**
+### Science Concept (7 min)
+**Topic: Infrared light — invisible light beyond red (NCERT Class 8 Ch.16)**
 
-> *"Teacher begins: Even real scientists must calibrate their instruments before taking readings. Your light sensor needs calibration too — if it's too sensitive, DigiBot runs even under room light. If it's not sensitive enough, it won't notice the torch. The blue screw is your calibration tool."*
+> *"Teacher begins: Our Light Follower is great, but it needs a separate torch. What if the robot could sense objects on its own? Not all light is visible! Beyond the red end of the rainbow, there is infrared (IR) light — our eyes cannot see it, but your TV remote uses it. The distance sensor on DigiBot has two tiny parts: one sends invisible IR light, and the other catches it when it bounces back from an object. This is the same physics as reflection, but with invisible light!"*
 
-### Physical Build (10 min)
-**Calibration Workshop**
+Key talking points:
+- Electromagnetic spectrum: visible light is only a small part
+- IR sensor = IR emitter + IR receiver (phototransistor)
+- The distance sensor uses the same calibration screw concept you learned in Class 1.3
+
+### Physical Build (8 min)
+**Distance Sensor Demo & Comparison**
 
 | Step | Action |
 |------|--------|
-| 1 | Disconnect motors (to prevent DigiBot from running off the table) |
-| 2 | Shine torch at different distances: 5 cm, 15 cm, 30 cm |
-| 3 | Adjust blue screw until sensor LED activates only at desired distance |
-| 4 | Reconnect motors |
+| 1 | Keep the Light Follower Bot assembled from Class 1.3 |
+| 2 | Swap light sensor for distance/IR sensor on Sensor Dock 1 |
+| 3 | Connect distance sensor → IN1 (3-pin wire) |
+| 4 | Calibrate: place hand 10 cm from sensor, adjust blue screw until sensor LED turns ON |
+| 5 | Observe: wave hand in front → motors spin. Remove hand → motors stop. |
 
-### Outcome (15 min — Free Play)
-- **Activity:** Students take turns leading each other's DigiBot robots around the room with flashlights.
-- **Class discussion:** "Why does the robot sometimes jitter at the edge of the light beam? What is happening at the sensor's threshold?"
-- **Module 1 Assessment:** Students sketch the light sensor circuit and explain how LDR, logic board, and LED eyes are connected.
+### Outcome (15 min — Free Play & Review)
+- **What you see:** The robot now responds to your hand instead of a torch — it detects objects using invisible IR light!
+- **Science link:** The IR sensor emits invisible light, detects its reflection, and triggers the motors — no separate torch needed. Students apply the calibration skills from Class 1.3 to a new sensor.
+- **Free Play:** Students take turns leading each other's DigiBot robots around the room — some with flashlights (light sensor), some with hand gestures (distance sensor).
+- **Class discussion:** "What's the difference between the light sensor and the distance sensor? One needs an external light source, the other has its own!"
+- **Module 1 Assessment:** Students sketch both sensor circuits and explain the difference between LDR (passive) and IR distance sensor (active).
 
 ---
 
@@ -168,7 +179,7 @@ Key talking points:
 - Buzzer frequency: ~2,000 Hz (a sharp beep)
 
 ### Physical Build (17 min)
-**Project 2: Say Hi with a Beep!**
+**Project 4: Say Hi with a Beep!**
 
 | Step | Action |
 |------|--------|
@@ -204,7 +215,7 @@ Key talking points:
 - This links to NCERT: "the number of oscillations per unit time is called frequency"
 
 ### Physical Build (18 min)
-**Project 11: Timed Alarm Bot *(New)***
+**Project 5: Timed Alarm Bot *(New)***
 
 | Step | Action |
 |------|--------|
@@ -250,139 +261,176 @@ Key talking points:
 
 # Module 3: Motion, Force & Mechanics
 
-## Class 3.1 — Speed, Direction, and Differential Drive
+## Class 3.1 — How Motors Work: Gears, Direction & Your First Moving Robot
 
 ### Pre-requisites
-- Baseboard, motors ×2, motor T mounts, tyres, castor wheel, distance sensors ×2, logic board, battery pack, wires
+- Baseboard, motors ×2, motor T mounts, tyres, castor wheel, distance sensor ×1, logic board, battery pack, wires
 
 ### Science Concept (8 min)
-**Topic: Speed = Distance ÷ Time; Direction of force (NCERT Class 7 Ch.13, Class 8 Ch.11)**
+**Topic: Electrical energy → rotational motion; Geared DC motors; Direction of force (NCERT Class 7 Ch.13, Class 8 Ch.11)**
 
-> *"Teacher begins: Speed tells us how fast something moves. But direction matters too! A car turns because one wheel spins faster than the other, or one stops. This is called differential drive. Our DigiBot has two motors — if only the right motor spins, DigiBot turns left. If both spin, it goes straight!"*
+> *"Teacher begins: What makes a wheel spin? Inside each motor is a coil of wire and a magnet. When electricity flows through the coil, it creates a magnetic field that pushes against the magnet — the shaft spins! But the shaft spins very fast and with little force. So we add gears — they slow down the speed but increase the force (torque). That's why our motors are called geared DC motors. Today we'll build a robot with ONE sensor and learn how changing motor direction works."*
 
 Key talking points:
+- DC motor: electrical energy → magnetic field → rotational motion
+- Gears: trade speed for torque (like bicycle gears)
 - Speed = Distance ÷ Time (draw a distance-time graph)
-- Differential drive: two wheels, independent control → steering
-- Friction of castor wheel: low friction allows easy turning
+- Direction of motion depends on how the motor is mounted
 
 ### Physical Build (18 min)
-**Project 5: Pet Me, Please! (Assembly)**
+**Project 6: One-Sensor Drive Bot**
 
 | Step | Action |
 |------|--------|
-| 1 | Mount Motor 1 (left) and Motor 2 (right) using Motor T, screws, and OK sticker check |
-| 2 | Attach tyres and castor wheel |
-| 3 | Mount Distance Sensor 1 on Sensor Dock 1, Distance Sensor 2 on Sensor Dock 2 |
-| 4 | Connect Distance Sensor 1 → IN1, Distance Sensor 2 → IN2 |
-| 5 | Connect Motor 1 → OUT2, Motor 2 → OUT1 *(cross-connected!)* |
-| 6 | Switch setting: **Unlink**, **Non-invert** |
-| 7 | Connect battery pack; calibrate both sensors for ~10 cm hand detection |
+| 1 | Mount Motor 1 (left) and Motor 2 (right) using Motor T mounts (OK sticker visible = correct side) |
+| 2 | Attach tyres via motor extenders |
+| 3 | Place castor wheel in front mount |
+| 4 | Mount distance sensor on Sensor Dock 1 (horizontal, facing forward) |
+| 5 | Connect distance sensor → IN1 |
+| 6 | Connect Motor 1 → OUT1, Motor 2 → OUT2 |
+| 7 | Enable **Link switch** (both motors driven by one sensor) |
+| 8 | Connect battery pack → Power port |
+| 9 | Calibrate sensor for ~10 cm hand detection |
+| 10 | **Experiment:** Wave hand → robot drives forward! |
+| 11 | **Motor Flip Experiment:** Turn OFF. Flip BOTH Motor T mounts upside-down (OK sticker now hidden). Turn ON. Wave hand → robot now drives **backward**! |
 
 ### Outcome (4 min)
-- **What you see:** Place both hands in front → robot moves forward. Remove left hand → robot turns right (towards remaining hand). It follows your gestures like a pet!
-- **Science link:** Two independent sensor-to-motor channels create differential drive. Speed and direction are controlled by hand position.
+- **What you see:** With normal mounts → robot drives forward when hand is detected. With flipped mounts → same signal, but robot reverses!
+- **Science link:** Flipping the motor mount reverses the direction of the shaft relative to the wheel. Same electrical signal, opposite physical motion. This is how real vehicles have forward and reverse gears.
+- **Discussion:** "We used Link switch so one sensor drives both motors. But what if we wanted each motor to respond to its own sensor? That's next class!"
 
 ---
 
-## Class 3.2 — Line Following: IR Reflection on Surfaces
+## Class 3.2 — Two Sensors, Two Motors: Pet Me, Please!
 
 ### Pre-requisites
-- Motors assembled from Class 3.1; distance sensors ×2; black tape track on white floor
+- One-Sensor Drive Bot from Class 3.1; distance sensor ×2 (add second sensor)
+
+### Science Concept (7 min)
+**Topic: Differential drive — independent motor control creates steering (NCERT Class 8 Ch.11: Force & Direction)**
+
+> *"Teacher begins: Last class, both motors did the same thing because of the Link switch. Today we Unlink them! Each sensor will control its own motor. If the left sensor sees your hand → left motor spins. If the right sensor sees your hand → right motor spins. What happens if only one motor spins? The robot TURNS! This is called differential drive — it's how tanks and wheelchairs steer."*
+
+Key talking points:
+- Unlink mode: each IN controls its own OUT independently
+- Differential drive: two wheels at different speeds → turning
+- One motor spinning + one stopped = robot turns toward the stopped side
+- Both motors spinning = straight forward
+
+### Physical Build (18 min)
+**Project 7: Pet Me, Please!**
+
+| Step | Action |
+|------|--------|
+| 1 | Keep motors and wheels from Class 3.1 (flip Motor T back to normal if needed — OK sticker visible) |
+| 2 | Mount Distance Sensor 1 on Sensor Dock 1, Distance Sensor 2 on Sensor Dock 2 |
+| 3 | Connect Distance Sensor 1 → IN1, Distance Sensor 2 → IN2 |
+| 4 | Connect Motor 1 → OUT2, Motor 2 → OUT1 *(cross-connected!)* |
+| 5 | Switch setting: **Unlink**, **Non-invert** |
+| 6 | Connect battery pack; calibrate both sensors for ~10 cm hand detection |
+| 7 | **Test:** Place both hands → forward. Remove left hand → turns right. Remove right hand → turns left. |
+
+### Outcome (5 min)
+- **What you see:** Place both hands in front → robot moves forward. Remove left hand → robot turns right (towards remaining hand). It follows your gestures like a pet!
+- **Science link:** Two independent sensor-to-motor channels create differential drive. The cross-connection ensures the robot turns *towards* the detected hand.
+- **Discussion:** "Notice the sensors face forward (horizontal). What happens if we point them downward at the floor? That's the Line Follower!"
+
+---
+
+## Class 3.3 — Line Following: IR Reflection on Surfaces
+
+### Pre-requisites
+- Pet Me robot from Class 3.2; black tape track on white floor
 
 ### Science Concept (7 min)
 **Topic: IR reflection off black vs white surfaces (NCERT Class 8 Ch.16)**
 
-> *"Teacher begins: Remember infrared light? White surfaces reflect most light back — including IR. Black surfaces absorb most light — the IR doesn't bounce back. The distance sensor can tell the difference! When it's over white floor, IR returns → sensor LED ON. Over black tape, IR is absorbed → sensor LED OFF. This is how our robot will follow a line!"*
+> *"Teacher begins: Our Pet Me robot follows hands. But what if it could follow a path on the floor — all by itself? Here's the trick: white surfaces reflect IR light back to the sensor (ON). Black surfaces absorb IR — nothing comes back (OFF). By pointing our sensors DOWNWARD at the floor, they can see the difference between white floor and black tape. Same sensors, same motors — just a different orientation!"*
+
+Key talking points:
+- Black absorbs IR, white reflects IR
+- Sensor orientation changes the robot's behaviour completely
+- Same hardware as Pet Me, but sensors face down instead of forward
+- Calibration is critical: adjust until white = both LEDs ON, black = LEDs OFF
 
 ### Physical Build (18 min)
-**Project 6: Line Follower Robot**
+**Project 8: Line Follower Robot**
 
 | Step | Action |
 |------|--------|
-| 1 | Place both distance sensors **vertically (facing downward)** in Sensor Docks |
-| 2 | Connect Sensor 1 → IN1, Sensor 2 → IN2 |
-| 3 | Connect Motor 1 → OUT1, Motor 2 → OUT2 |
-| 4 | Enable **Link switch** *(Note: this differs from Pet Me setup)* |
-| 5 | **Calibration (critical):** Place DigiBot on white floor → both sensor LEDs should be ON. Move to black tape → LEDs should turn OFF |
-| 6 | Adjust blue screws on both sensors to achieve this |
+| 1 | Keep the Pet Me robot assembled from Class 3.2 |
+| 2 | Rotate both distance sensors to face **vertically downward** |
+| 3 | Connect Sensor 1 → IN1, Sensor 2 → IN2 |
+| 4 | Connect Motor 1 → OUT1, Motor 2 → OUT2 *(Note: undo the cross-connection from Pet Me)* |
+| 5 | Switch setting: **Unlink**, **Non-invert** |
+| 6 | **Calibration (critical):** Place on white floor → both sensor LEDs should be ON. Move to black tape → LEDs should turn OFF. Adjust blue screws. |
 | 7 | Place on circular black tape track |
 
 ### Outcome (5 min)
-- **What you see:** DigiBot moves forward on white, and when one sensor crosses over black tape, the corresponding motor adjusts — robot turns to stay on the line!
-- **Science link:** IR absorption by black surfaces vs reflection by white surfaces drives the differential motor control.
+- **What you see:** DigiBot moves forward on white. When one sensor crosses over black tape, the corresponding motor adjusts — robot turns to stay on the line!
+- **Science link:** IR absorption by black surfaces vs reflection by white surfaces drives the differential motor control. The same differential drive principle from Class 3.2, now automated.
+- **Discussion:** "The sensors face down and see the floor. But what about the table edge — where the floor just... disappears? What would the sensor see? That's our next challenge!"
 
 ---
 
-## Class 3.3 — Cliff Avoider: Edge Detection
+## Class 3.4 — Cliff Avoider: The Capstone Challenge
 
 ### Pre-requisites
-- Line Follower build from Class 3.2; a table with clear edges
+- Line Follower from Class 3.3; a table with clear edges
 
 ### Science Concept (5 min)
-**Topic: Gravity, falling, and safety sensing (NCERT Class 8 Ch.11: Force)**
+**Topic: Edge detection, reversed logic, and the integration of motion concepts (NCERT Class 8 Ch.11: Force)**
 
-> *"Teacher begins: What happens if DigiBot reaches the edge of a table? It falls! But what if the sensors can see the edge? When the table surface is there, the sensors detect it (IR reflects). When there's nothing (the edge), IR doesn't return. We'll reverse the sensor connections so DigiBot turns AWAY from the edge — it avoids the cliff!"*
+> *"Teacher begins: This is the hardest project in Module 3 — it combines EVERYTHING you've learned. The sensors face downward (like Line Follower). Over the table, IR reflects back (ON). At the edge — nothing comes back (OFF). But here's the twist: we want the robot to turn AWAY from the edge. So we reverse the sensor connections. You'll need to think about motor direction, sensor placement, and wire logic all at once!"*
+
+Key talking points:
+- Edge = no surface = no IR reflection = sensor OFF
+- Reversed wiring: Sensor 1 → IN2, Sensor 2 → IN1 (swapped!)
+- This creates avoidance instead of following behaviour
+- Same principle used in real Roomba vacuum robots
+- Students must apply: motor direction (3.1), differential drive (3.2), sensor orientation (3.3), and reversed wiring (new)
 
 ### Physical Build (15 min)
-**Project 7: Cliff Avoider Bot**
+**Project 9: Cliff Avoider Bot**
 
 | Step | Action |
 |------|--------|
-| 1 | Keep sensors facing downward (same as line follower) |
-| 2 | **Reverse sensor connections:** Sensor 1 → IN2, Sensor 2 → IN1 |
-| 3 | Connect Motor 1 → OUT1, Motor 2 → OUT2 |
-| 4 | Switch setting as per line follower |
-| 5 | Place DigiBot on table, aimed diagonally toward the edge |
+| 1 | Keep sensors facing downward (same as Line Follower) |
+| 2 | Position sensors so they extend slightly past the edge of the baseboard (they need to "see" the table edge) |
+| 3 | **Reverse sensor connections:** Sensor 1 → IN2, Sensor 2 → IN1 |
+| 4 | Connect Motor 1 → OUT1, Motor 2 → OUT2 |
+| 5 | Switch setting: **Unlink**, **Non-invert** |
+| 6 | **Safety:** Hold hands near table edges during testing! |
+| 7 | Place DigiBot on table, aimed diagonally toward the edge |
 
 ### Outcome (10 min)
-- **What you see:** DigiBot drives toward the table edge. When one sensor detects "no surface" (edge), the corresponding motor stops → DigiBot turns away from the cliff!
-- **Safety:** Hold hands near edges to catch DigiBot if calibration is off. Never let it fall.
-- **Science link:** The reversed connections make the robot react to the *absence* of a reflected signal, demonstrating the concept of edge detection used in real vacuum robots.
-
----
-
-## Class 3.4 — Motion Module: Free Drive & Review
-
-### Pre-requisites
-- All motion builds available
-
-### Science Concept (5 min)
-**Review: Speed, Differential Drive, IR Reflection, Edge Detection**
-
-### Physical Build (10 min)
-**Creative Challenge**
-
-| Challenge | Description |
-|-----------|-------------|
-| A | Create a custom black tape track with sharp turns — can your Line Follower handle it? |
-| B | Place obstacles on the table edges — can Cliff Avoider navigate all of them? |
-| C | Combine Pet Me's hand gesture control with a buzzer — make DigiBot beep while turning |
-
-### Outcome (15 min — Free Play + Assessment)
-- Students race their Line Followers on a shared track
-- **Module 3 Assessment:** Each student draws a top-down diagram of their robot showing sensor placement, motor placement, and explains why reversing sensor wires changes robot behaviour.
+- **What you see:** DigiBot drives toward the table edge. When one sensor detects "no surface" (edge), the corresponding motor on the *opposite* side stops → DigiBot turns away from the cliff!
+- **Safety:** Always hold hands near edges to catch DigiBot if calibration is off. Never let it fall.
+- **Science link:** The reversed connections make the robot react to the *absence* of a reflected signal. This is edge detection — the same concept used in real vacuum robots and industrial safety systems.
+- **Module 3 Assessment:** Students explain the 4 concepts they combined: *motor direction, differential drive, sensor orientation, and reversed wiring.* Each student draws a top-down diagram showing sensor and motor placement.
 
 ---
 
 # Module 4: Water, Conductivity & Circuits
 
-## Class 4.1 — Electrical Conductivity: Why Wet Soil Conducts
+## Class 4.1 — Water Management: The Science of Automatic Taps
 
 ### Pre-requisites
 - Baseboard, stand bits, distance sensor, water pump, LED eyes, logic board, battery pack, wires, water pipe, bowl of water
 
 ### Science Concept (8 min)
-**Topic: Conductors, Insulators, and Conductivity of Water (NCERT Class 6 Ch.12, Class 8 Ch.14)**
+**Topic: Water Conservation & Sensor-Based Automation (NCERT Class 6 Ch.14, Class 8 Ch.18)**
 
-> *"Teacher begins: Does water conduct electricity? Pure water does not! But the water in soil, rivers, and taps has dissolved minerals and salts — these make it a conductor. The water sensor in your kit has two metal probes. When they are in wet soil, electricity flows between them easily. In dry soil, electricity barely flows. This is why the sensor can tell if your plant is thirsty!"*
+> *"Teacher begins: Have you ever used a tap in a mall, airport, or hospital where you just place your hands underneath and water flows automatically? No handle, no knob — just wave your hand! These are called touchless or automatic taps. Why do buildings use them? Two big reasons: hygiene (you don't touch anything) and water conservation (the tap runs only when your hand is there, so no water is wasted). Today, we're going to build our own automatic tap using DigiBot! We'll use the distance sensor to detect a hand and a water pump to push water through a pipe — exactly like the real thing."*
 
 Key talking points:
-- Conductors (metals, salty water) vs Insulators (rubber, dry air, pure water)
-- The water sensor probes measure conductivity of soil
-- Water pump: electrical motor spins an impeller that pushes water out through a pipe
+- Water is a precious natural resource — NCERT emphasises reducing wastage
+- Automatic taps save water by running only when needed (sensor-controlled)
+- The distance sensor (IR) detects a hand in front of it (same sensor from Module 1 & 3)
+- Water pump: an electrical motor spins an impeller that pushes water out through a pipe
 
 ### Physical Build (18 min)
-**Project 8: Automatic Hand Tap**
+**Project 9: Automatic Hand Tap**
 
 | Step | Action |
 |------|--------|
@@ -397,24 +445,30 @@ Key talking points:
 | 9 | Put water pump in bowl of water; attach pipe pointing into sink/second bowl |
 
 ### Outcome (4 min)
-- **What you see:** Place hand in front of sensor → water flows out of the pipe, LED eyes glow. Remove hand → water & eyes stop. Just like an automatic tap!
-- **Science link:** Distance sensor detects hand (IR reflection) → logic board sends power to pump → motor spins impeller → water flows. Sensor → Logic → Actuator loop.
+- **What you see:** Place hand in front of sensor → water flows out of the pipe, LED eyes glow. Remove hand → water & eyes stop. Just like the automatic taps in malls and airports!
+- **Science link:** Distance sensor detects hand (IR reflection) → logic board sends power to pump → motor spins impeller → water flows. Sensor → Logic → Actuator loop. No water wasted when no hand is present.
+- **Discussion:** "How much water do you think a regular dripping tap wastes in a day? Automatic taps solve this problem!"
 - **Safety:** Keep water away from the logic board and battery pack!
 
 ---
 
-## Class 4.2 — Water Level Detection and the Invert Switch
+## Class 4.2 — Electrical Conductivity: Meet the Water Sensor
 
 ### Pre-requisites
 - Water sensor, water pump, buzzer, glass, large bowl of water, double-sided tape
 
-### Science Concept (7 min)
-**Topic: Water conductivity in practice; the Invert switch revisited (NCERT Class 8 Ch.14)**
+### Science Concept (8 min)
+**Topic: Conductors, Insulators, and Conductivity of Water (NCERT Class 6 Ch.12, Class 8 Ch.14)**
 
-> *"Teacher begins: Last class we used a distance sensor to control water. Today we use the water sensor directly — it detects water touching its metal probes. But here's the challenge: we want the pump to STOP when the glass is full, not START. So we need the Invert switch! Remember: Invert = NOT gate = flip the output."*
+> *"Teacher begins: Last class our automatic tap used a distance sensor to detect a hand. But what if we want to detect water itself? Does water conduct electricity? Pure water does not! But the water in our taps, rivers, and soil has dissolved minerals and salts — these make it a conductor. Look at the water sensor in your kit — it has two metal probes close together. When water touches both probes, electricity flows between them and the sensor says ON. When dry, no flow — sensor says OFF. Today we'll use this sensor to build a smart water tank that fills itself and stops when full! But here's the challenge: we want the pump to STOP when the glass is full, not START. So we need the Invert switch! Remember: Invert = NOT gate = flip the output."*
+
+Key talking points:
+- Conductors (metals, salty water) vs Insulators (rubber, dry air, pure water)
+- The water sensor probes detect the presence of water by measuring conductivity
+- Invert switch revisited: reversing the output logic (NOT gate from Module 1)
 
 ### Physical Build (18 min)
-**Project 9: Water Tank Full Alarm**
+**Project 10: Water Tank Full Alarm**
 
 | Step | Action |
 |------|--------|
@@ -445,7 +499,7 @@ Key talking points:
 > *"Teacher begins: What if DigiBot could water your plant automatically? The water sensor goes into the soil. When soil is dry → no conductivity → pump turns on → waters the plant. When soil is wet → conductivity → pump stops. This is a closed loop — the sensor continuously checks and the system responds!"*
 
 ### Physical Build (15 min)
-**Project 10: Automatic Watering Planter**
+**Project 11: Automatic Watering Planter**
 
 | Step | Action |
 |------|--------|
@@ -464,9 +518,168 @@ Key talking points:
 
 ---
 
-# Module 5: Heat, Fire & Safety Automation
+# Module 5: Environmental Science & Air Quality
 
-## Class 5.1 — Heat Radiation and Combustion
+## Class 5.1 — Air Pollution: What's in the Air We Breathe?
+
+### Pre-requisites
+- Baseboard, stand bits, MQ135 gas sensor, buzzer, LED eyes, logic board, battery pack, wires
+- **Teacher supplies:** Agarbatti (incense stick), lighter, hand sanitizer, nail polish remover, cotton ball, whiteboard marker (optional)
+
+### Science Concept (8 min)
+**Topic: Air Pollution — pollutants, greenhouse gases, health effects (NCERT Class 8 Ch.18)**
+
+> *"Teacher begins: The air we breathe is mostly nitrogen (78%) and oxygen (21%). But human activities add harmful gases — CO₂ from vehicles, SO₂ from factories, NO₂ from burning fuel, and smoke from fires. These pollutants cause breathing problems and global warming. The MQ135 sensor in your kit has a special coating of tin-dioxide (SnO₂) that changes its electrical resistance when these gases touch it. More gas = lower resistance = more current = sensor triggers! Today, we will test MULTIPLE pollutants and see the sensor react to each one."*
+
+Key talking points:
+- Major pollutants: CO₂, CO, NH₃, NOₓ, SO₂, alcohol vapours, benzene, smoke
+- Greenhouse effect: CO₂ and methane trap heat in the atmosphere
+- MQ135 sensor: SnO₂ surface adsorbs gas molecules → resistance drops → signal generated
+- Real-world application: air quality index (AQI), pollution monitors in cities
+- **Today's experiment:** We will test 4 different gas sources and see the sensor detect ALL of them!
+
+### Physical Build (10 min)
+**Project 12: Air Quality Monitor**
+
+| Step | Action |
+|------|--------|
+| 1 | Use stand bits (stationary project) |
+| 2 | Mount MQ135 sensor on Sensor Dock 1 |
+| 3 | Connect MQ135 → IN1 (3-pin wire) |
+| 4 | Connect buzzer → OUT1 (2-pin wire) |
+| 5 | Connect LED eyes → OUT2 (2-pin wire) |
+| 6 | Enable **Link switch** |
+| 7 | Connect battery pack → Power port |
+| 8 | Wait 30 seconds for the sensor to warm up |
+
+### Pollutant Testing Lab (12 min)
+**Test 4 different pollutants and fill the Pollutant Log Sheet!**
+
+| # | Gas Source | What It Simulates | How To Test |
+|---|-----------|-------------------|-------------|
+| 1 | **Agarbatti (incense) smoke** | Smoke and carbon monoxide (CO) — what comes from burning things | Teacher lights one incense stick and holds it ~10 cm from the sensor |
+| 2 | **Hand sanitizer** | Alcohol vapours (VOCs) — the kind released by cleaning products and paints | Squeeze a drop onto your palm, hold your open hand near the sensor |
+| 3 | **Your breath** | Carbon dioxide (CO₂) — the gas you breathe out, and what cars release | Blow slowly and gently toward the sensor from ~5 cm |
+| 4 | **Nail polish remover (acetone)** | Chemical fumes — similar to factory and industrial pollution | Dab a cotton ball, hold it near the sensor |
+
+**Pollutant Log Sheet** (students fill this in their notebooks):
+
+| Gas Source | Did the sensor trigger? (Yes/No) | How fast? (Instant / Few seconds / Slow) |
+|------------|---|-|
+| Agarbatti smoke | | |
+| Hand sanitizer | | |
+| Breath (CO₂) | | |
+| Nail polish remover | | |
+
+### Outcome (5 min)
+- **What you see/hear:** The same sensor detects ALL different types of pollutants — smoke, alcohol vapour, CO₂, and chemical fumes. Each one makes the buzzer sound and LED eyes glow!
+- **Science link:** The SnO₂ coating on the MQ135 sensor reacts to many different gas molecules. Smoke particles, alcohol molecules, and CO₂ all cause the resistance to change. That's why one sensor can detect multiple types of pollution — just like the real air quality monitors in smart cities.
+- **Discussion:** "Which gas source triggered the sensor the fastest? Why do you think that is? Which everyday pollutant in your home or school could this sensor detect?"
+- **Safety:** Only use teacher-approved test substances. The teacher handles the incense stick and lighter. Never use matches, toxic chemicals, or open flames near the sensor.
+
+---
+
+## Class 5.2 — Automated Ventilation: Sensor-Controlled Fan
+
+### Pre-requisites
+- MQ135 build from Class 5.1 + DC fan module + LED eyes
+
+### Science Concept (7 min)
+**Topic: Automated response to environmental changes; sensor-controlled actuators (NCERT Class 8 Ch.18)**
+
+> *"Teacher begins: In real buildings, when air quality drops, exhaust fans automatically turn on to push polluted air out and bring fresh air in. How? A gas sensor detects pollution → sends a signal → fan motor starts spinning. This is called automated environmental control. Today, we'll build exactly this using the MQ135 sensor and a real fan! You will actually feel the breeze when bad air is detected."*
+
+Key talking points:
+- Sensor → Logic → Actuator: the same pattern from every module
+- Fan is a DC motor with blades — converts electrical energy to airflow
+- Automatic ventilation saves energy: fan runs only when needed
+- Real-world: kitchen exhaust hoods, bathroom fans, car cabin air systems
+
+### Physical Build (18 min)
+**Project 13: Smart Ventilation System**
+
+| Step | Action |
+|------|--------|
+| 1 | Keep MQ135 on Sensor Dock 1 from previous class |
+| 2 | Connect MQ135 → IN1 |
+| 3 | Connect DC fan → OUT1 |
+| 4 | Connect LED eyes → OUT2 |
+| 5 | Enable **Link switch** (both fan and LED from one sensor) |
+| 6 | Switch setting: **Non-invert** |
+| 7 | Connect battery pack → Power port |
+| 8 | Blow gently on the MQ135 sensor |
+
+### Outcome (5 min)
+- **What you see/feel:** When gas detected → fan spins and you feel real airflow + LED eyes glow as a warning. Clean air → fan stops + LEDs off.
+- **Science link:** Automated environmental control using sensor → logic → actuator chain. The fan converts electrical energy into kinetic energy of air molecules — moving polluted air away.
+- **Discussion:** "List 3 places where automatic ventilation is critical (chemical labs, underground parking, kitchens). Why is a fan better than just an alarm?"
+
+---
+
+## Class 5.3 — Air Quality Patrol: Mapping Pollution in Your School
+
+### Pre-requisites
+- Baseboard, stand bits, MQ135 gas sensor, LED eyes, buzzer, logic board, battery pack, wires
+- **Student supplies:** Notebook, pencil, black marker (for marking the potentiometer)
+
+### Science Concept (8 min)
+**Topic: Measuring and comparing pollution levels (NCERT Class 8 Ch.18)**
+
+> *"Teacher begins: So far we know our MQ135 sensor can detect pollution, but can it tell us HOW MUCH pollution there is? Not directly — it's a yes/no sensor. But here's a clever trick: the blue knob (potentiometer) on the sensor sets HOW SENSITIVE it is. If you turn it all the way down, the sensor won't trigger unless there's A LOT of pollution. If you turn it all the way up, even a tiny bit of gas will set it off. So here's the idea: go to a location, start with the knob at the lowest sensitivity, and slowly turn it up until the sensor triggers. The more you had to turn, the cleaner the air! We can count the lines on the knob to get a POLLUTION SCORE for each place."*
+
+Key talking points:
+- Potentiometer = adjustable resistance = sensitivity control
+- Low sensitivity setting = only triggers in very polluted air
+- High sensitivity setting = triggers even in slightly polluted air
+- Counting the lines on the knob from zero to trigger point gives us a number we can compare
+- **Lower score = more polluted** (sensor triggers easily) | **Higher score = cleaner air** (sensor needs high sensitivity)
+
+### Physical Build (5 min — Rebuild from Class 5.1)
+**Air Quality Patrol Setup**
+
+| Step | Action |
+|------|--------|
+| 1 | Mount MQ135 sensor on Sensor Dock 1 |
+| 2 | Connect MQ135 → IN1 |
+| 3 | Connect LED eyes → OUT1 (simple visual indicator, easy to see outdoors) |
+| 4 | Connect buzzer → OUT2 |
+| 5 | Enable **Link switch** |
+| 6 | Connect battery pack |
+| 7 | Turn the potentiometer knob to **minimum sensitivity** (fully to one side — sensor should NOT be triggered) |
+
+### Field Investigation (15 min)
+**Take DigiBot on a Pollution Patrol around the school!**
+
+Visit 4–5 locations. At each one:
+1. Hold DigiBot at waist height
+2. Turn the knob to **minimum sensitivity** (LED eyes should be OFF)
+3. **Slowly** turn the knob the other way until the LED eyes turn ON
+4. **Mark the trigger point** on the knob with a black marker
+5. Count the number of ridges/lines between zero and your mark — write it down
+6. Reset the knob to minimum before moving to the next location
+
+**Pollution Score Sheet:**
+
+| Location | Lines from zero to trigger | Pollution Score |
+|----------|---------------------------|-----------------|
+| Classroom | | |
+| Corridor | | |
+| Canteen / Kitchen area | | |
+| Near main gate / road | | |
+| Near garden / trees | | |
+
+### Outcome (7 min — Back in class)
+- **What you found:** Different locations have different pollution scores! Near the road probably scored lowest (most polluted), and near the garden scored highest (cleanest air).
+- **Science link:** The potentiometer controls how much resistance is in the sensor circuit. By adjusting it at each location, we're using it like a measuring scale — turning a simple on/off sensor into a tool that can compare air quality in different places. This is similar to how scientists calibrate instruments before taking readings.
+- **Create your Air Quality Map:** Draw a simple map of your school. Write each location's pollution score on the map. Colour the dirty areas red and clean areas green.
+- **Discussion:** "Why is the air near the road dirtier than near the garden? (Vehicle exhaust CO₂, NO₂ vs. trees absorbing CO₂ and releasing O₂.) Where should the school install an air purifier?"
+- **Module 5 Assessment:** "Explain how we turned a simple on/off sensor into a measurement tool. What does a LOW pollution score mean? What does a HIGH pollution score mean?"
+
+---
+
+# Module 6: Heat, Fire & Safety Automation
+
+## Class 6.1 — Heat Radiation and Combustion
 
 ### Pre-requisites
 - Baseboard, stand bits, flame sensor, buzzer, LED eyes, logic board, battery pack, wires
@@ -484,7 +697,7 @@ Key talking points:
 - **Fire safety rules** from NCERT: keep inflammable materials away; use fire extinguishers
 
 ### Physical Build (17 min)
-**Project 12: Fire Alarm Bot *(New)***
+**Project 14: Fire Alarm Bot**
 
 | Step | Action |
 |------|--------|
@@ -504,10 +717,10 @@ Key talking points:
 
 ---
 
-## Class 5.2 — The Relay: Safe Switching of High-Power Devices
+## Class 6.2 — The Relay: Safe Switching & Emergency Systems
 
 ### Pre-requisites
-- Same flame sensor build + 5V relay module
+- Same flame sensor build from Class 6.1 + 5V relay module
 
 ### Science Concept (8 min)
 **Topic: Relays, electrical isolation, and safe switching (NCERT Class 7 Ch.4: Conductors & Insulators)**
@@ -521,7 +734,7 @@ Key talking points:
 - In our kit, we use the relay at 5V level only (no AC mains) for safety in the classroom
 
 ### Physical Build (17 min)
-**Project 13: Smart Emergency Switch *(New)***
+**Project 15: Smart Emergency Switch**
 
 | Step | Action |
 |------|--------|
@@ -540,121 +753,70 @@ Key talking points:
 
 ---
 
-## Class 5.3 — Safety Module: Capstone & Review
+## Class 6.3 — Fire Suppression & Redundant Safety Systems
 
 ### Pre-requisites
-- All Module 5 builds available
-
-### Science Concept (5 min)
-**Review: Radiation, Combustion, Relay, Electrical Isolation**
-
-### Physical Build (10 min)
-**Creative Challenge**
-
-| Challenge | Description |
-|-----------|-------------|
-| A | Connect flame sensor to drive both the relay AND the buzzer/LED eyes independently (Unlink mode, relay on OUT1 with Invert, buzzer on OUT2 without Invert) |
-| B | Replace the flame sensor with the distance sensor — now the relay activates when someone comes close. Design a "security alarm" that cuts power when an intruder is detected |
-
-### Outcome (15 min — Presentations + Assessment)
-- Students demonstrate their safety system to the class with a 2-minute explanation
-- **Module 5 Assessment:** "Explain in your own words: Why is the relay safer than directly connecting the logic board to a 220V fan? Use the word 'isolation' in your answer."
-
----
-
-# Module 6: Environmental Science & Air Quality
-
-## Class 6.1 — Air Pollution: What's in the Air We Breathe?
-
-### Pre-requisites
-- Baseboard, stand bits, MQ135 gas sensor, buzzer, LED eyes, logic board, battery pack, wires
+- Flame sensor, MQ135 gas sensor (from Module 5), water pump, buzzer, LED eyes, logic board, battery pack, wires, water pipe, bowl of water
+- **Teacher supplies:** A small candle and lighter (TEACHER USE ONLY)
 
 ### Science Concept (8 min)
-**Topic: Air Pollution — pollutants, greenhouse gases, health effects (NCERT Class 8 Ch.18)**
+**Topic: Redundancy in safety-critical systems; OR logic (NCERT Class 7 Ch.4, Class 8 Ch.6)**
 
-> *"Teacher begins: The air we breathe is mostly nitrogen (78%) and oxygen (21%). But human activities add harmful gases — CO₂ from vehicles, SO₂ from factories, NO₂ from burning fuel, and smoke from fires. These pollutants cause breathing problems and global warming. The MQ135 sensor in your kit has a special coating of tin-dioxide (SnO₂) that changes its electrical resistance when these gases touch it. More gas = lower resistance = more current = sensor triggers!"*
+> *"Teacher begins: Real buildings don't rely on just one fire sensor. What if the heat detector fails? What if there's smoke but no visible flame? Engineers use REDUNDANCY — multiple different sensors detecting the same danger through different physics. Smoke detectors sense particles in air, heat detectors sense temperature, flame detectors sense IR radiation. If ANY one of them triggers, the safety system activates. This is called OR logic — Sensor A OR Sensor B = ALARM. Today, we'll build the most advanced project in the entire course — a fire suppression system with redundant detection!"*
 
 Key talking points:
-- Major pollutants: CO₂, CO, NH₃, NOₓ, SO₂, alcohol vapours, benzene, smoke
-- Greenhouse effect: CO₂ and methane trap heat in the atmosphere
-- MQ135 sensor: SnO₂ surface adsorbs gas molecules → resistance drops → signal generated
-- Real-world application: air quality index (AQI), pollution monitors in cities
+- Redundancy = multiple independent safety channels
+- OR logic: if **either** sensor detects danger → system responds
+- Flame sensor detects **IR radiation** (heat/light from fire)
+- MQ135 detects **smoke and combustion gases** (chemical byproduct of fire)
+- False positives: cooking smoke triggers MQ135 but not flame sensor — not a fire!
+- False negatives: small flame may not produce enough smoke for MQ135 — but flame sensor catches it
+- Two sensors with different physics → much better coverage than one sensor alone
 
-### Physical Build (17 min)
-**Project 14: Air Quality Monitor *(New)***
+### Physical Build — Stage A (10 min)
+**Project 16A: Fire Extinguisher Bot**
 
 | Step | Action |
 |------|--------|
 | 1 | Use stand bits (stationary project) |
-| 2 | Mount MQ135 sensor on Sensor Dock 1 |
-| 3 | Connect MQ135 → IN1 (3-pin wire) |
-| 4 | Connect buzzer → OUT1 (2-pin wire) |
-| 5 | Connect LED eyes → OUT2 (2-pin wire) |
-| 6 | Enable **Link switch** |
+| 2 | Mount flame sensor on Sensor Dock 1 (facing outward) |
+| 3 | Connect flame sensor → IN1 |
+| 4 | Connect water pump → OUT1 |
+| 5 | Connect buzzer → OUT2 |
+| 6 | Enable **Link switch** (both outputs from flame sensor) |
 | 7 | Connect battery pack → Power port |
-| 8 | **Test:** Hold a cotton ball soaked in nail polish remover (acetone) ~5 cm from the sensor. Or blow gently on the sensor (CO₂ from breath). |
+| 8 | Put water pump in bowl of water; attach pipe pointing toward the candle area |
+| 9 | **Teacher lights candle** ~15 cm from sensor |
 
-### Outcome (5 min)
-- **What you see/hear:** When gas/volatile vapour is near the sensor, buzzer sounds and LED eyes glow — air quality alert!
-- **Science link:** The SnO₂ coating on the MQ135 sensor changes resistance when gas molecules are adsorbed. This is a real chemical process demonstrating how pollutants interact with materials.
-- **Safety:** Only use teacher-approved test substances. Never use matches or toxic chemicals.
+**Stage A Outcome:**
+- **What you see:** Fire detected → water pump sprays water toward the flame + buzzer sounds alarm → fire is extinguished!
+- **Science link:** Flame sensor detects IR radiation → logic board triggers both pump and buzzer. The water absorbs heat from the flame, bringing its temperature below the ignition point — extinguishing it.
+- **Safety:** Keep water away from logic board and battery pack!
 
----
+### Physical Build — Stage B (10 min modification)
+**Project 16B: Redundant Fire Detection System**
 
-## Class 6.2 — Automated Environmental Control with Relay
-
-### Pre-requisites
-- MQ135 build from Class 6.1 + 5V relay module
-
-### Science Concept (7 min)
-**Topic: Automated response to environmental changes; feedback control (NCERT Class 8 Ch.18)**
-
-> *"Teacher begins: In real buildings, when air quality drops, exhaust fans automatically turn on to push polluted air out and bring fresh air in. How? A gas sensor detects pollution → sends a signal → relay activates a fan motor. This is called automated environmental control. Today, we'll build exactly this using the MQ135 sensor and relay!"*
-
-### Physical Build (18 min)
-**Project 15: Smart Ventilation Alert *(New)***
+Students modify the Fire Extinguisher Bot to add the MQ135 from Module 5:
 
 | Step | Action |
 |------|--------|
-| 1 | Keep MQ135 on Sensor Dock 1 from previous class |
-| 2 | Connect MQ135 → IN1 |
-| 3 | Connect relay → OUT1 |
-| 4 | Connect buzzer to relay's output terminals (simulating an exhaust fan) |
-| 5 | Switch setting: **Unlink**, **Non-invert** |
-| 6 | Connect battery pack → Power port |
-| 7 | Blow gently on the MQ135 sensor |
+| 1 | Keep flame sensor on Sensor Dock 1 |
+| 2 | Add MQ135 gas sensor on Sensor Dock 2 |
+| 3 | Connect flame sensor → IN1 |
+| 4 | Connect MQ135 → IN2 |
+| 5 | Connect water pump → OUT1 (driven by flame sensor) |
+| 6 | Connect buzzer → OUT2 (driven by MQ135) |
+| 7 | Switch to **Unlink** mode (each sensor drives its own output independently) |
+| 8 | Connect battery pack → Power port |
+| 9 | **Test 1:** Teacher lights candle → flame sensor triggers water pump (fire suppression!) |
+| 10 | **Test 2:** Blow on MQ135 → gas sensor triggers buzzer (smoke alarm!) |
+| 11 | **Test 3:** Candle near both sensors → BOTH pump and buzzer activate (full response!) |
 
-### Outcome (5 min)
-- **What you see/hear:** When gas detected → relay clicks ON → buzzer (simulating fan) activates. Clean air → relay clicks OFF → fan stops.
-- **Science link:** Automated environmental control using sensor → relay → actuator chain. In real systems, the relay would control a high-power exhaust fan.
-- **Discussion:** "List 3 places where automatic ventilation is critical (chemical labs, underground parking, kitchens)."
-
----
-
-## Class 6.3 — Environment Module: Capstone & Course Review
-
-### Pre-requisites
-- All Module 6 builds available; journal/notebook
-
-### Science Concept (5 min)
-**Topic: Full Course Review — Light, Sound, Motion, Water, Fire, Air**
-
-> *"Teacher begins: Over the past 20 classes, you have learned about light reflection, IR sensing, sound vibration, frequency, differential drive, conductivity, heat radiation, combustion, relay isolation, air pollution, and automated control — all using one small robot kit and zero coding! Let's celebrate what you've learned."*
-
-### Physical Build (10 min)
-**Final Challenge — Design Your Own Project**
-
-| Challenge | Description |
-|-----------|-------------|
-| A | Combine any 2 sensors to create a NEW project not in the manual. Give it a name and explain the science. |
-| B | Write a "Challenge Card" for a classmate: describe the inputs, outputs, and switch settings — but don't tell them the science. Let them figure out why it works! |
-
-### Outcome (15 min — Final Presentations + Course Assessment)
-- Each student/group presents their original project to the class.
-- **Final Assessment:** Complete a one-page "Science Journal Summary" with:
-  - 6 science concepts learned (one per module)
-  - Your favourite project and why
-  - One real-world problem you could solve with sensors and a relay
+### Outcome (2 min)
+- **What you see:** Two independent safety channels working together. Flame → water pump. Smoke → buzzer. Both → both activate. The system responds to EITHER threat!
+- **Science link:** In Unlink mode, each sensor independently controls its own output. The overall system responds if EITHER sensor detects danger — that's OR logic at the system level! In a real building, sprinkler systems and smoke alarms are triggered by different sensor types. Together, they form a redundant safety net.
+- **Hardware honesty moment:** "With our logic board, each sensor drives its own output independently. In a real building's computer, engineers can program true OR: either sensor triggers ALL outputs. That's one reason why advanced safety systems use microcontrollers — something you might learn when you start coding!"
+- **Module 6 Assessment:** Students explain why redundancy is important in safety systems. "What could go wrong with only one sensor? Give two examples of false positives and false negatives."
 
 ---
 
@@ -663,20 +825,23 @@ Key talking points:
 | Project | IN1 Sensor | IN2 Sensor | OUT1 | OUT2 | Link? | Invert? |
 |---------|-----------|-----------|------|------|-------|---------|
 | P1: Wake Up | Light Sensor | — | LED Eyes | — | Unlink | Non-invert |
-| P2: Say Hi | Distance Sensor | — | Buzzer | — | Unlink | Non-invert |
-| P3: Morning Alarm | Light Sensor | — | Buzzer | — | Unlink | Non-invert |
-| P4: Light Follower | Light Sensor | — | Motor 1 | Motor 2 | **Link** | Non-invert |
-| P5: Pet Me | Distance 1 | Distance 2 | Motor 2\* | Motor 1\* | Unlink | Non-invert |
-| P6: Line Follower | Distance 1 ↓ | Distance 2 ↓ | Motor 1 | Motor 2 | **Link** | Non-invert |
-| P7: Cliff Avoider | Distance 1 → IN2\* | Distance 2 → IN1\* | Motor 1 | Motor 2 | **Link** | Non-invert |
-| P8: Auto Tap | Distance Sensor | — | Pump | LED Eyes | **Link** | Non-invert |
-| P9: Tank Alarm | Water Sensor | — | Buzzer | Pump | Unlink | **Invert OUT2** |
-| P10: Planter | Water Sensor | — | Pump | Buzzer | **Link** | Non-invert |
-| P11: Timed Alarm | NE555 Timer | — | Buzzer | LED Eyes | **Link** | Non-invert |
-| P12: Fire Alarm | Flame Sensor | — | Buzzer | LED Eyes | **Link** | Non-invert |
-| P13: Emergency Switch | Flame Sensor | — | Relay | — | Unlink | **Invert OUT1** |
-| P14: Air Monitor | MQ135 | — | Buzzer | LED Eyes | **Link** | Non-invert |
-| P15: Ventilation | MQ135 | — | Relay | — | Unlink | Non-invert |
+| P2: Laser Tripwire | Light Sensor | — | Buzzer | — | Unlink | **Invert OUT1** |
+| P3: Light Follower | Light Sensor | — | Motor 1 | Motor 2 | **Link** | Non-invert |
+| P4: Say Hi | Distance Sensor | — | Buzzer | — | Unlink | Non-invert |
+| P5: Timed Alarm | NE555 Timer | — | Buzzer | LED Eyes | **Link** | Non-invert |
+| P6: One-Sensor Drive | Distance Sensor | — | Motor 1 | Motor 2 | **Link** | Non-invert |
+| P7: Pet Me | Distance 1 | Distance 2 | Motor 2\* | Motor 1\* | Unlink | Non-invert |
+| P8: Line Follower | Distance 1 ↓ | Distance 2 ↓ | Motor 1 | Motor 2 | Unlink | Non-invert |
+| P9: Cliff Avoider | Distance 1 → IN2\* | Distance 2 → IN1\* | Motor 1 | Motor 2 | Unlink | Non-invert |
+| P9: Auto Tap | Distance Sensor | — | Pump | LED Eyes | **Link** | Non-invert |
+| P10: Tank Alarm | Water Sensor | — | Buzzer | Pump | Unlink | **Invert OUT2** |
+| P11: Planter | Water Sensor | — | Pump | Buzzer | **Link** | Non-invert |
+| P12: Air Monitor | MQ135 | — | Buzzer | LED Eyes | **Link** | Non-invert |
+| P13: Ventilation | MQ135 | — | Fan | LED Eyes | **Link** | Non-invert |
+| P14: Fire Alarm | Flame Sensor | — | Buzzer | LED Eyes | **Link** | Non-invert |
+| P15: Emergency Switch | Flame Sensor | — | Relay | — | Unlink | **Invert OUT1** |
+| P16A: Fire Extinguisher | Flame Sensor | — | Pump | Buzzer | **Link** | Non-invert |
+| P16B: Redundant Fire | Flame Sensor | MQ135 | Pump | Buzzer | Unlink | Non-invert |
 
 \* *Cross-connected or reversed for differential drive / cliff avoidance*
 
@@ -690,5 +855,5 @@ Key talking points:
 | 2 — Sound | Baseboard, Stand bits, Logic board, Battery pack, NE555 Timer, Distance sensor, Buzzer, LED eyes, 3-pin wires, 2-pin wires |
 | 3 — Motion | Baseboard, Logic board, Battery pack, Distance sensors ×2, Motors ×2, Motor T ×4, Tyres, Castor wheel, Black tape, 3-pin wires, 2-pin wires |
 | 4 — Water | Baseboard, Stand bits, Logic board, Battery pack, Water sensor, Distance sensor, Water pump, Buzzer, LED eyes, Water pipe, Bowls, Double-sided tape, 3-pin wires, 2-pin wires |
-| 5 — Fire/Safety | Baseboard, Stand bits, Logic board, Battery pack, Flame sensor, 5V Relay module, Buzzer, LED eyes, Candle (teacher only), 3-pin wires, 2-pin wires |
-| 6 — Air Quality | Baseboard, Stand bits, Logic board, Battery pack, MQ135 Gas sensor, 5V Relay module, Buzzer, LED eyes, 3-pin wires, 2-pin wires |
+| 5 — Air Quality | Baseboard, Stand bits, Logic board, Battery pack, MQ135 Gas sensor, DC fan, Buzzer, LED eyes, 3-pin wires, 2-pin wires |
+| 6 — Fire/Safety | Baseboard, Stand bits, Logic board, Battery pack, Flame sensor, MQ135 Gas sensor, 5V Relay module, Water pump, Buzzer, LED eyes, Water pipe, Bowls, Candle (teacher only), 3-pin wires, 2-pin wires |

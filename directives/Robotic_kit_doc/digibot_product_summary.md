@@ -68,6 +68,7 @@ DigiBot 2.0 is a no-coding DIY STEM Robotics Kit designed to introduce children 
 - LED eyes
 - Buzzer
 - Water pump
+- DC Fan
 - 5V Relay module (for driving AC or high-power DC loads)
 
 ### Computation
