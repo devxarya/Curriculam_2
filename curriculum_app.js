@@ -28,7 +28,7 @@ function renderFramework() {
     const totalProjects = 16;
     const totalClasses = MODULES.reduce((s, m) => s + m.classes, 0);
     let html = `<div class="stats">
-    <div class="stat"><div class="stat-value">6</div><div class="stat-label">Modules</div></div>
+    <div class="stat"><div class="stat-value">7</div><div class="stat-label">Modules</div></div>
     <div class="stat"><div class="stat-value">${totalClasses}</div><div class="stat-label">Classes</div></div>
     <div class="stat"><div class="stat-value">${totalProjects}</div><div class="stat-label">Projects</div></div>
     <div class="stat"><div class="stat-value">6–14</div><div class="stat-label">Age Group</div></div>

@@ -9,9 +9,120 @@
 
 ---
 
-# Module 1: The Physics of Light
+# Module 1: Introduction to Electronics & Circuits
 
-## Class 1.1 — What is Light? How Do Sensors "See"?
+## Class 1.1 — Electricity, Circuits & Your First Solder
+
+### Pre-requisites
+- Soldering iron, solder wire, strip board, safety goggles (NOT part of DigiBot kit — school/teacher must arrange)
+- Per student: 1× LED, 1× resistor (330Ω), 1× mini slide switch, 1× coin cell battery holder + battery, hookup wire
+- Whiteboard, markers, a torch
+
+### Science Concept (10 min)
+**Topic: What is Electricity? Open & Closed Circuits (NCERT Class 6 Ch.12)**
+
+> *"Teacher begins: What happens when you switch on a torch? Light comes on! But how? Inside the torch, there's a BATTERY (it pushes electricity), WIRES (they carry electricity), and a BULB (it glows when electricity flows through it). Together, they form a CIRCUIT — a complete loop. If you break the loop anywhere — if you cut the wire or remove the battery — the light stops. That's called an OPEN circuit. When the loop is complete, that's a CLOSED circuit."*
+
+Key talking points:
+- Electricity = flow of tiny particles called electrons through a wire
+- Battery = the push (voltage) that makes electrons move
+- Water-pipe analogy: battery = pump, wire = pipe, current = water flowing through
+- Conductors = materials that let electricity pass (metals, water with salt)
+- Insulators = materials that block electricity (plastic, rubber, wood, glass)
+- **Activity:** Pick up 5 classroom objects. Sort them into conductors and insulators. (Metal key = conductor, eraser = insulator, pencil graphite = conductor!)
+- Open circuit = broken loop, no current flows
+- Closed circuit = complete loop, current flows, LED glows
+- Components vocabulary: **Battery** (push), **Wire** (path), **Switch** (gate — opens/closes the circuit), **Resistor** (speed bump — slows down current to protect the LED), **LED** (light that only works one way — long leg = positive, short leg = negative)
+
+### Soldering Build (20 min)
+**Activity: Build Your Own LED Circuit**
+
+**⚠️ Safety Briefing (2 min):**
+- Soldering iron tip is VERY HOT (300°C) — never touch it!
+- Always place the iron on its stand when not using it
+- Work in a well-ventilated area (open windows)
+- Wear safety goggles
+- Never point the iron at anyone
+
+**Build Steps:**
+
+| Step | Action |
+|------|--------|
+| 1 | Place the strip board on the table |
+| 2 | Insert the battery holder leads into the board |
+| 3 | Insert the mini slide switch — one leg connects to battery (+) |
+| 4 | Insert the resistor (330Ω) — one leg to the switch, other leg to LED (+) long leg |
+| 5 | Insert the LED — long leg (+) to resistor, short leg (−) to battery (−) |
+| 6 | Teacher demonstrates how to solder: touch iron to joint, feed solder wire, hold 3 seconds, remove |
+| 7 | Students solder each connection (teacher supervises closely) |
+| 8 | Flip the switch ON — LED should glow! |
+
+### Outcome (5 min — but flexible with soldering time)
+- **What you see:** When the switch is ON, the LED glows. Switch OFF = LED stops. You just built a CLOSED CIRCUIT with your own hands!
+- **Science link:** The battery pushes electrons through the wire. The switch opens/closes the path. The resistor slows down the current so the LED doesn't burn out. The LED converts electrical energy into light energy.
+- **Polarity lesson:** Try flipping the LED around (swap the legs). What happens? Nothing! LEDs only work one way — they have POLARITY. Remember this for later!
+- **Take-home:** Students keep their soldered LED circuit as a souvenir from their first electronics class.
+
+---
+
+## Class 1.2 — Meet DigiBot: From Circuits to Robots
+
+### Pre-requisites
+- DigiBot kit (complete, unboxed), student's soldered LED circuit from Class 1.1
+
+### Science Concept (5 min)
+**Topic: Why Robots? From Manual Circuits to Smart Circuits**
+
+> *"Teacher begins: Remember how long it took to solder just ONE LED circuit yesterday? You had to be super careful with the hot iron, get the polarity right, and solder each connection one by one. Now imagine building a robot with motors, sensors, a buzzer, and LED eyes — you'd spend DAYS soldering! That's why engineers created kits like DigiBot. With DigiBot, you just PLUG coloured wires into ports — no soldering, no mess, no waiting. You can build a working robot in 5 minutes and spend the rest of the time learning the SCIENCE behind it."*
+
+### The Bridge: From Your Circuit to DigiBot (10 min)
+
+> *"Let's look at what you built in Class 1.1 and see how DigiBot does the same thing — but faster, safer, and smarter."*
+
+| What you used in Class 1.1 | What DigiBot has | Why DigiBot is better |
+|---|---|---|
+| **Switch** (input — you pressed it) | **Sensors** (input — they detect light, distance, gas, water *automatically*!) | Sensors don't need you to press anything — they FEEL the world on their own |
+| **LED** (output — it glowed) | **LED Eyes, Buzzer, Motors, Fan, Water Pump** (outputs) | Many different types of output, not just light |
+| **Battery** (power source) | **Battery Pack** (same idea!) | Same concept, just packaged neatly |
+| **Your brain** (you decided when to press switch) | **Logic Board** (it decides based on sensor readings — no coding needed!) | The logic board is the robot's brain — it reads the sensor and controls the output |
+| **Soldered wires** (hard, slow, permanent) | **Plug-and-play wires + ports** (IN1, IN2, OUT1, OUT2) | Fast, reusable, no burns! |
+
+### Kit Orientation (10 min)
+**Unbox and identify every DigiBot component:**
+
+| Category | Components |
+|----------|------------|
+| **Sensors (Inputs)** | Light sensor (LDR), Distance/IR sensor, MQ135 gas sensor, Water/moisture sensor, Flame sensor |
+| **Outputs** | LED eyes, Buzzer, DC motors ×2, DC fan, Water pump |
+| **Brain** | Logic board — has IN1, IN2 (input ports), OUT1, OUT2 (output ports) |
+| **Switches** | Link/Unlink (connect or separate sensors), Invert/Non-invert (reverse the logic) |
+| **Structure** | Baseboard, stand bits, motor T-mounts, tyres, castor wheel, wires |
+| **Power** | Battery pack |
+| **Special** | NE555 timer module, 5V relay module |
+
+### Teacher Demo Build (5 min)
+**Live demonstration of S-L-O pattern:**
+
+| Step | Action |
+|------|--------|
+| 1 | Mount light sensor on Sensor Dock 1 |
+| 2 | Connect light sensor → IN1 |
+| 3 | Connect LED eyes → OUT1 |
+| 4 | Connect battery pack |
+| 5 | Shine torch on sensor → LED eyes glow! |
+| 6 | Cover sensor → LED eyes turn off! |
+
+> *"See? The SENSOR felt the light. The LOGIC BOARD decided what to do. The LED EYES did something. Sensor → Logic → Output. This is the pattern for EVERY project we'll build from Module 2 onwards!"*
+
+### Outcome
+- **What you learned:** "In Class 1.1, YOU were the brain — you pressed the switch. From now on, the SENSOR will be the input and the LOGIC BOARD will be the brain. You don't need to press anything — the robot decides on its own!"
+- **Module 1 Assessment:** "Name 3 sensors in the DigiBot kit and tell me what each one detects. Explain the difference between your soldered circuit and a DigiBot build."
+
+---
+
+# Module 2: The Physics of Light
+
+## Class 2.1 — What is Light? How Do Sensors "See"?
 
 ### Pre-requisites
 - DigiBot baseboard assembled with stand bits
@@ -45,14 +156,14 @@ Key talking points:
 ### Outcome (4 min)
 - **What you see:** When torch shines on the light sensor, the LED eyes glow. Remove the torch → eyes turn off.
 - **Science link:** The LDR allows more current to flow when illuminated, which the logic board interprets as a "1" (ON) signal, powering the LED eyes.
-- **Class discussion:** "What would happen if we flipped the Invert switch? Predict before trying!" (Preview of Class 1.2)
+- **Class discussion:** "What would happen if we flipped the Invert switch? Predict before trying!" (Preview of Class 2.2)
 
 ---
 
-## Class 1.2 — The NOT Gate & Laser Tripwire Alarm
+## Class 2.2 — The NOT Gate & Laser Tripwire Alarm
 
 ### Pre-requisites
-- Working "Wake Up, DigiBot!" setup from Class 1.1 with Light Sensor on IN1
+- Working "Wake Up, DigiBot!" setup from Class 2.1 with Light Sensor on IN1
 - Buzzer available for swap
 - A steady torch or a cheap red laser pointer (Teacher use/supervision)
 
@@ -71,7 +182,7 @@ Key talking points:
 
 | Step | Action |
 |------|--------|
-| 1 | Keep the Light Sensor → IN1 wiring from Class 1.1 |
+| 1 | Keep the Light Sensor → IN1 wiring from Class 2.1 |
 | 2 | Swap the LED eyes for the **Buzzer** on OUT1 |
 | 3 | Place a steady torch or laser pointer across the table, aiming directly at the Light Sensor |
 | 4 | Turn on the robot. The buzzer should be sounding loudly! |
@@ -82,14 +193,14 @@ Key talking points:
 ### Outcome (5 min)
 - **What you see (and hear):** When the light beam is unbroken, the robot is silent. When a "thief" breaks the beam, the sensor reads Dark (0), the NOT gate flips it to ON (1), and the buzzer sounds!
 - **Science link:** The Invert switch demonstrates digital logic inversion (NOT gate) to create an active-low security system.
-- **Discussion:** "Our tripwire works, but we need a separate torch to shine the light. What if the robot could shine its *own invisible* light and look for the reflection instead?" (Preview of Class 1.3)
+- **Discussion:** "Our tripwire works, but we need a separate torch to shine the light. What if the robot could shine its *own invisible* light and look for the reflection instead?" (Preview of Class 2.3)
 
 ---
 
-## Class 1.3 — Sensor Calibration & the Light Follower Bot
+## Class 2.3 — Sensor Calibration & the Light Follower Bot
 
 ### Pre-requisites
-- Working Laser Tripwire setup from Class 1.2 (Light Sensor on IN1)
+- Working Laser Tripwire setup from Class 2.2 (Light Sensor on IN1)
 - Motors ×2, motor T mounts, tyres, castor wheel
 
 ### Science Concept (5 min)
@@ -124,10 +235,10 @@ Key talking points:
 
 ---
 
-## Class 1.4 — Infrared Light, Distance Detection & Free Play
+## Class 2.4 — Infrared Light, Distance Detection & Free Play
 
 ### Pre-requisites
-- Fully assembled Light Follower Bot from Class 1.3
+- Fully assembled Light Follower Bot from Class 2.3
 - Distance/IR sensor available
 
 ### Science Concept (7 min)
@@ -138,14 +249,14 @@ Key talking points:
 Key talking points:
 - Electromagnetic spectrum: visible light is only a small part
 - IR sensor = IR emitter + IR receiver (phototransistor)
-- The distance sensor uses the same calibration screw concept you learned in Class 1.3
+- The distance sensor uses the same calibration screw concept you learned in Class 2.3
 
 ### Physical Build (8 min)
 **Distance Sensor Demo & Comparison**
 
 | Step | Action |
 |------|--------|
-| 1 | Keep the Light Follower Bot assembled from Class 1.3 |
+| 1 | Keep the Light Follower Bot assembled from Class 2.3 |
 | 2 | Swap light sensor for distance/IR sensor on Sensor Dock 1 |
 | 3 | Connect distance sensor → IN1 (3-pin wire) |
 | 4 | Calibrate: place hand 10 cm from sensor, adjust blue screw until sensor LED turns ON |
@@ -153,16 +264,16 @@ Key talking points:
 
 ### Outcome (15 min — Free Play & Review)
 - **What you see:** The robot now responds to your hand instead of a torch — it detects objects using invisible IR light!
-- **Science link:** The IR sensor emits invisible light, detects its reflection, and triggers the motors — no separate torch needed. Students apply the calibration skills from Class 1.3 to a new sensor.
+- **Science link:** The IR sensor emits invisible light, detects its reflection, and triggers the motors — no separate torch needed. Students apply the calibration skills from Class 2.3 to a new sensor.
 - **Free Play:** Students take turns leading each other's DigiBot robots around the room — some with flashlights (light sensor), some with hand gestures (distance sensor).
 - **Class discussion:** "What's the difference between the light sensor and the distance sensor? One needs an external light source, the other has its own!"
-- **Module 1 Assessment:** Students sketch both sensor circuits and explain the difference between LDR (passive) and IR distance sensor (active).
+- **Module 2 Assessment:** Students sketch both sensor circuits and explain the difference between LDR (passive) and IR distance sensor (active).
 
 ---
 
-# Module 2: The Physics of Sound & Timing
+# Module 3: The Physics of Sound & Timing
 
-## Class 2.1 — Sound is Vibration; Meet the Buzzer
+## Class 3.1 — Sound is Vibration; Meet the Buzzer
 
 ### Pre-requisites
 - Baseboard with stand bits, distance sensor, buzzer, logic board, battery pack, wires
@@ -198,7 +309,7 @@ Key talking points:
 
 ---
 
-## Class 2.2 — The NE555 Timer: Electrical Oscillation
+## Class 3.2 — The NE555 Timer: Electrical Oscillation
 
 ### Pre-requisites
 - NE555 Timer module, buzzer, LED eyes, logic board, battery pack, wires
@@ -235,10 +346,10 @@ Key talking points:
 
 ---
 
-## Class 2.3 — Sound Project Showcase & Review
+## Class 3.3 — Sound Project Showcase & Review
 
 ### Pre-requisites
-- All builds from Class 2.1 and 2.2 available
+- All builds from Class 3.1 and 2.2 available
 
 ### Science Concept (5 min)
 **Topic: Review — Sound, Vibration, Frequency, NOT gate (Recap)**
@@ -255,13 +366,13 @@ Key talking points:
 
 ### Outcome (10 min — Presentations)
 - Each student/group presents their modification and explains the science behind it
-- **Module 2 Assessment:** Oral quiz — "What is the difference between the NE555 timer signal and the distance sensor signal? One is periodic, one is event-triggered."
+- **Module 3 Assessment:** Oral quiz — "What is the difference between the NE555 timer signal and the distance sensor signal? One is periodic, one is event-triggered."
 
 ---
 
-# Module 3: Motion, Force & Mechanics
+# Module 4: Motion, Force & Mechanics
 
-## Class 3.1 — How Motors Work: Gears, Direction & Your First Moving Robot
+## Class 4.1 — How Motors Work: Gears, Direction & Your First Moving Robot
 
 ### Pre-requisites
 - Baseboard, motors ×2, motor T mounts, tyres, castor wheel, distance sensor ×1, logic board, battery pack, wires
@@ -301,10 +412,10 @@ Key talking points:
 
 ---
 
-## Class 3.2 — Two Sensors, Two Motors: Pet Me, Please!
+## Class 4.2 — Two Sensors, Two Motors: Pet Me, Please!
 
 ### Pre-requisites
-- One-Sensor Drive Bot from Class 3.1; distance sensor ×2 (add second sensor)
+- One-Sensor Drive Bot from Class 4.1; distance sensor ×2 (add second sensor)
 
 ### Science Concept (7 min)
 **Topic: Differential drive — independent motor control creates steering (NCERT Class 8 Ch.11: Force & Direction)**
@@ -322,7 +433,7 @@ Key talking points:
 
 | Step | Action |
 |------|--------|
-| 1 | Keep motors and wheels from Class 3.1 (flip Motor T back to normal if needed — OK sticker visible) |
+| 1 | Keep motors and wheels from Class 4.1 (flip Motor T back to normal if needed — OK sticker visible) |
 | 2 | Mount Distance Sensor 1 on Sensor Dock 1, Distance Sensor 2 on Sensor Dock 2 |
 | 3 | Connect Distance Sensor 1 → IN1, Distance Sensor 2 → IN2 |
 | 4 | Connect Motor 1 → OUT2, Motor 2 → OUT1 *(cross-connected!)* |
@@ -337,10 +448,10 @@ Key talking points:
 
 ---
 
-## Class 3.3 — Line Following: IR Reflection on Surfaces
+## Class 4.3 — Line Following: IR Reflection on Surfaces
 
 ### Pre-requisites
-- Pet Me robot from Class 3.2; black tape track on white floor
+- Pet Me robot from Class 4.2; black tape track on white floor
 
 ### Science Concept (7 min)
 **Topic: IR reflection off black vs white surfaces (NCERT Class 8 Ch.16)**
@@ -358,7 +469,7 @@ Key talking points:
 
 | Step | Action |
 |------|--------|
-| 1 | Keep the Pet Me robot assembled from Class 3.2 |
+| 1 | Keep the Pet Me robot assembled from Class 4.2 |
 | 2 | Rotate both distance sensors to face **vertically downward** |
 | 3 | Connect Sensor 1 → IN1, Sensor 2 → IN2 |
 | 4 | Connect Motor 1 → OUT1, Motor 2 → OUT2 *(Note: undo the cross-connection from Pet Me)* |
@@ -368,20 +479,20 @@ Key talking points:
 
 ### Outcome (5 min)
 - **What you see:** DigiBot moves forward on white. When one sensor crosses over black tape, the corresponding motor adjusts — robot turns to stay on the line!
-- **Science link:** IR absorption by black surfaces vs reflection by white surfaces drives the differential motor control. The same differential drive principle from Class 3.2, now automated.
+- **Science link:** IR absorption by black surfaces vs reflection by white surfaces drives the differential motor control. The same differential drive principle from Class 4.2, now automated.
 - **Discussion:** "The sensors face down and see the floor. But what about the table edge — where the floor just... disappears? What would the sensor see? That's our next challenge!"
 
 ---
 
-## Class 3.4 — Cliff Avoider: The Capstone Challenge
+## Class 4.4 — Cliff Avoider: The Capstone Challenge
 
 ### Pre-requisites
-- Line Follower from Class 3.3; a table with clear edges
+- Line Follower from Class 4.3; a table with clear edges
 
 ### Science Concept (5 min)
 **Topic: Edge detection, reversed logic, and the integration of motion concepts (NCERT Class 8 Ch.11: Force)**
 
-> *"Teacher begins: This is the hardest project in Module 3 — it combines EVERYTHING you've learned. The sensors face downward (like Line Follower). Over the table, IR reflects back (ON). At the edge — nothing comes back (OFF). But here's the twist: we want the robot to turn AWAY from the edge. So we reverse the sensor connections. You'll need to think about motor direction, sensor placement, and wire logic all at once!"*
+> *"Teacher begins: This is the hardest project in Module 4 — it combines EVERYTHING you've learned. The sensors face downward (like Line Follower). Over the table, IR reflects back (ON). At the edge — nothing comes back (OFF). But here's the twist: we want the robot to turn AWAY from the edge. So we reverse the sensor connections. You'll need to think about motor direction, sensor placement, and wire logic all at once!"*
 
 Key talking points:
 - Edge = no surface = no IR reflection = sensor OFF
@@ -407,13 +518,13 @@ Key talking points:
 - **What you see:** DigiBot drives toward the table edge. When one sensor detects "no surface" (edge), the corresponding motor on the *opposite* side stops → DigiBot turns away from the cliff!
 - **Safety:** Always hold hands near edges to catch DigiBot if calibration is off. Never let it fall.
 - **Science link:** The reversed connections make the robot react to the *absence* of a reflected signal. This is edge detection — the same concept used in real vacuum robots and industrial safety systems.
-- **Module 3 Assessment:** Students explain the 4 concepts they combined: *motor direction, differential drive, sensor orientation, and reversed wiring.* Each student draws a top-down diagram showing sensor and motor placement.
+- **Module 4 Assessment:** Students explain the 4 concepts they combined: *motor direction, differential drive, sensor orientation, and reversed wiring.* Each student draws a top-down diagram showing sensor and motor placement.
 
 ---
 
-# Module 4: Water, Conductivity & Circuits
+# Module 5: Water, Conductivity & Circuits
 
-## Class 4.1 — Water Management: The Science of Automatic Taps
+## Class 5.1 — Water Management: The Science of Automatic Taps
 
 ### Pre-requisites
 - Baseboard, stand bits, distance sensor, water pump, LED eyes, logic board, battery pack, wires, water pipe, bowl of water
@@ -426,7 +537,7 @@ Key talking points:
 Key talking points:
 - Water is a precious natural resource — NCERT emphasises reducing wastage
 - Automatic taps save water by running only when needed (sensor-controlled)
-- The distance sensor (IR) detects a hand in front of it (same sensor from Module 1 & 3)
+- The distance sensor (IR) detects a hand in front of it (same sensor from Module 2 & 3)
 - Water pump: an electrical motor spins an impeller that pushes water out through a pipe
 
 ### Physical Build (18 min)
@@ -452,7 +563,7 @@ Key talking points:
 
 ---
 
-## Class 4.2 — Electrical Conductivity: Meet the Water Sensor
+## Class 5.2 — Electrical Conductivity: Meet the Water Sensor
 
 ### Pre-requisites
 - Water sensor, water pump, buzzer, glass, large bowl of water, double-sided tape
@@ -488,7 +599,7 @@ Key talking points:
 
 ---
 
-## Class 4.3 — Automatic Plant Watering & Module Review
+## Class 5.3 — Automatic Plant Watering & Module Review
 
 ### Pre-requisites
 - Water sensor, water pump, buzzer, a potted plant (or simulated soil), bowl of water
@@ -514,13 +625,13 @@ Key talking points:
 
 ### Outcome (10 min — Demo + Assessment)
 - **What you see:** Dry soil → pump waters the plant + buzzer beeps. Soil gets wet → system stops.
-- **Module 4 Assessment:** Draw a flowchart: Sensor reads soil → Is it dry? → Yes: pump on → No: pump off. Label each part with the science concept.
+- **Module 5 Assessment:** Draw a flowchart: Sensor reads soil → Is it dry? → Yes: pump on → No: pump off. Label each part with the science concept.
 
 ---
 
-# Module 5: Environmental Science & Air Quality
+# Module 6: Environmental Science & Air Quality
 
-## Class 5.1 — Air Pollution: What's in the Air We Breathe?
+## Class 6.1 — Air Pollution: What's in the Air We Breathe?
 
 ### Pre-requisites
 - Baseboard, stand bits, MQ135 gas sensor, buzzer, LED eyes, logic board, battery pack, wires
@@ -579,10 +690,10 @@ Key talking points:
 
 ---
 
-## Class 5.2 — Automated Ventilation: Sensor-Controlled Fan
+## Class 6.2 — Automated Ventilation: Sensor-Controlled Fan
 
 ### Pre-requisites
-- MQ135 build from Class 5.1 + DC fan module + LED eyes
+- MQ135 build from Class 6.1 + DC fan module + LED eyes
 
 ### Science Concept (7 min)
 **Topic: Automated response to environmental changes; sensor-controlled actuators (NCERT Class 8 Ch.18)**
@@ -616,7 +727,7 @@ Key talking points:
 
 ---
 
-## Class 5.3 — Air Quality Patrol: Mapping Pollution in Your School
+## Class 6.3 — Air Quality Patrol: Mapping Pollution in Your School
 
 ### Pre-requisites
 - Baseboard, stand bits, MQ135 gas sensor, LED eyes, buzzer, logic board, battery pack, wires
@@ -634,7 +745,7 @@ Key talking points:
 - Counting the lines on the knob from zero to trigger point gives us a number we can compare
 - **Lower score = more polluted** (sensor triggers easily) | **Higher score = cleaner air** (sensor needs high sensitivity)
 
-### Physical Build (5 min — Rebuild from Class 5.1)
+### Physical Build (5 min — Rebuild from Class 6.1)
 **Air Quality Patrol Setup**
 
 | Step | Action |
@@ -673,13 +784,13 @@ Visit 4–5 locations. At each one:
 - **Science link:** The potentiometer controls how much resistance is in the sensor circuit. By adjusting it at each location, we're using it like a measuring scale — turning a simple on/off sensor into a tool that can compare air quality in different places. This is similar to how scientists calibrate instruments before taking readings.
 - **Create your Air Quality Map:** Draw a simple map of your school. Write each location's pollution score on the map. Colour the dirty areas red and clean areas green.
 - **Discussion:** "Why is the air near the road dirtier than near the garden? (Vehicle exhaust CO₂, NO₂ vs. trees absorbing CO₂ and releasing O₂.) Where should the school install an air purifier?"
-- **Module 5 Assessment:** "Explain how we turned a simple on/off sensor into a measurement tool. What does a LOW pollution score mean? What does a HIGH pollution score mean?"
+- **Module 6 Assessment:** "Explain how we turned a simple on/off sensor into a measurement tool. What does a LOW pollution score mean? What does a HIGH pollution score mean?"
 
 ---
 
-# Module 6: Heat, Fire & Safety Automation
+# Module 7: Heat, Fire & Safety Automation
 
-## Class 6.1 — Heat Radiation and Combustion
+## Class 7.1 — Heat Radiation and Combustion
 
 ### Pre-requisites
 - Baseboard, stand bits, flame sensor, buzzer, LED eyes, logic board, battery pack, wires
@@ -717,10 +828,10 @@ Key talking points:
 
 ---
 
-## Class 6.2 — The Relay: Safe Switching & Emergency Systems
+## Class 7.2 — The Relay: Safe Switching & Emergency Systems
 
 ### Pre-requisites
-- Same flame sensor build from Class 6.1 + 5V relay module
+- Same flame sensor build from Class 7.1 + 5V relay module
 
 ### Science Concept (8 min)
 **Topic: Relays, electrical isolation, and safe switching (NCERT Class 7 Ch.4: Conductors & Insulators)**
@@ -753,7 +864,7 @@ Key talking points:
 
 ---
 
-## Class 6.3 — Fire Suppression & Redundant Safety Systems
+## Class 7.3 — Fire Suppression & Redundant Safety Systems
 
 ### Pre-requisites
 - Flame sensor, MQ135 gas sensor (from Module 5), water pump, buzzer, LED eyes, logic board, battery pack, wires, water pipe, bowl of water
@@ -796,7 +907,7 @@ Key talking points:
 ### Physical Build — Stage B (10 min modification)
 **Project 16B: Redundant Fire Detection System**
 
-Students modify the Fire Extinguisher Bot to add the MQ135 from Module 5:
+Students modify the Fire Extinguisher Bot to add the MQ135 from Module 6:
 
 | Step | Action |
 |------|--------|
@@ -816,7 +927,7 @@ Students modify the Fire Extinguisher Bot to add the MQ135 from Module 5:
 - **What you see:** Two independent safety channels working together. Flame → water pump. Smoke → buzzer. Both → both activate. The system responds to EITHER threat!
 - **Science link:** In Unlink mode, each sensor independently controls its own output. The overall system responds if EITHER sensor detects danger — that's OR logic at the system level! In a real building, sprinkler systems and smoke alarms are triggered by different sensor types. Together, they form a redundant safety net.
 - **Hardware honesty moment:** "With our logic board, each sensor drives its own output independently. In a real building's computer, engineers can program true OR: either sensor triggers ALL outputs. That's one reason why advanced safety systems use microcontrollers — something you might learn when you start coding!"
-- **Module 6 Assessment:** Students explain why redundancy is important in safety systems. "What could go wrong with only one sensor? Give two examples of false positives and false negatives."
+- **Module 7 Assessment:** Students explain why redundancy is important in safety systems. "What could go wrong with only one sensor? Give two examples of false positives and false negatives."
 
 ---
 

@@ -4,7 +4,35 @@
 
 ---
 
-## 1. The Physics of Light
+## 1. Introduction to Electronics & Circuits
+
+### Curriculum Pointer
+**NCERT Class 6 – Electricity & Circuits (Chapter 12)**
+
+Students learn what electricity is, how circuits work (open vs closed), and identify conductors and insulators from everyday objects.
+
+### Goal
+Establish foundational electronics vocabulary and hands-on confidence **before** introducing sensors and robotics. Students learn that a **circuit** is a closed loop through which electricity flows, that a **switch** opens or closes this path, and that a **resistor** limits current to protect components. They solder a real LED circuit — then discover that DigiBot eliminates the tedium of soldering with plug-and-play wires, letting them focus on learning science instead.
+
+### Physical Outcome (Manual Circuit)
+| Component | Science Principle |
+|---|---|
+| **LED** | Electrical energy → light energy; polarity — current flows one way only (NCERT Class 6: Circuits) |
+| **Switch** | Opens/closes a circuit path — controls current flow (NCERT Class 6: Open & Closed Circuits) |
+| **Resistor** | Limits current flow to protect the LED from burning out (NCERT Class 6: Conductors & Insulators) |
+| **Battery** | Provides the "push" (voltage) that makes electrons flow through the circuit |
+
+### Kit Projects
+- *No DigiBot projects in this module.* Students build a manual soldered LED circuit (battery → switch → resistor → LED) and then transition to the DigiBot kit in Class 1.2 with a teacher demo.
+
+### Policy Alignment
+- **NEP 2020 §4.6:** "Experiential learning will be adopted, including hands-on learning."
+- **NCERT Class 6 Ch.12:** "An electric circuit provides a complete path for electricity to pass between the terminals of the cell."
+- **ATL Handbook:** Pre-Tinker level — students build foundational skills and confidence before progressing to sensor-based robotics.
+
+---
+
+## 2. The Physics of Light
 
 ### Curriculum Pointer
 **NCERT Class 6 – Light, Shadows & Reflections** | **Class 8 – Light (Chapter 16)**
@@ -32,7 +60,7 @@ Teach students that **infrared light** (a form of light invisible to the human e
 
 ---
 
-## 2. The Physics of Sound
+## 3. The Physics of Sound
 
 ### Curriculum Pointer
 **NCERT Class 8 – Sound (Chapter 13)**
@@ -58,7 +86,7 @@ Teach students that the **NE555 Timer IC** generates an electrical pulse at a se
 
 ---
 
-## 3. The Physics of Motion & Mechanics
+## 4. The Physics of Motion & Mechanics
 
 ### Curriculum Pointer
 **NCERT Class 7 – Motion & Time (Chapter 13)** | **Class 8 – Force & Pressure (Chapter 11)**
@@ -88,7 +116,7 @@ Teach students that a **DC motor** converts electrical energy into rotational mo
 
 ---
 
-## 4. The Science of Water & Electrical Conductivity
+## 5. The Science of Water & Electrical Conductivity
 
 ### Curriculum Pointer
 **NCERT Class 6 – Electricity & Circuits (Chapter 12)** | **Class 8 – Chemical Effects of Electric Current (Chapter 14)**
@@ -116,7 +144,7 @@ Teach students that the **Water/Moisture Sensor** works because wet soil allows 
 
 ---
 
-## 5. Environmental Science & Air Quality
+## 6. Environmental Science & Air Quality
 
 ### Curriculum Pointer
 **NCERT Class 8 – Pollution of Air & Water (Chapter 18)** | **Class 7 – Wastewater Story (Chapter 18)**
@@ -144,7 +172,7 @@ Teach students that the **MQ135 Gas/Air Quality Sensor** detects harmful gases (
 
 ---
 
-## 6. Heat, Fire & Safety Automation
+## 7. Heat, Fire & Safety Automation
 
 ### Curriculum Pointer
 **NCERT Class 7 – Heat (Chapter 4)** | **Class 8 – Combustion & Flame (Chapter 6)**
