@@ -1,0 +1,136 @@
+{
+    "brand_name": "DigiDocks",
+    "product_name": "DigiBot 2.0",
+    "brand_personality": {
+        "tone": [
+            "educational",
+            "playful",
+            "future-focused",
+            "trustworthy",
+            "kid-friendly"
+        ],
+        "target_audience": [
+            "kids age 8-16",
+            "parents",
+            "educators"
+        ],
+        "emotion": [
+            "curiosity",
+            "confidence",
+            "innovation",
+            "learning through fun"
+        ]
+    },
+    "color_palette": {
+        "primary": {
+            "blue_main": "#3F6DE0",
+            "blue_light": "#CFE0FF",
+            "blue_dark": "#1F3E8A"
+        },
+        "secondary": {
+            "yellow": "#FFC42E",
+            "orange": "#F26A2E"
+        },
+        "neutral": {
+            "white": "#FFFFFF",
+            "off_white": "#F5F7FB",
+            "dark_text": "#1E2A3A"
+        },
+        "usage_guidelines": {
+            "backgrounds": "light blue or white",
+            "highlights": "yellow and orange for emphasis",
+            "text_primary": "dark blue",
+            "icons_accents": "yellow or orange"
+        }
+    },
+    "typography": {
+        "primary_font": {
+            "name": "Peace Sans",
+            "style": "rounded, bold, friendly",
+            "usage": [
+                "headings",
+                "titles",
+                "product names"
+            ]
+        },
+        "secondary_font": {
+            "name": "League spartan",
+            "style": "clean, readable",
+            "usage": [
+                "body text",
+                "descriptions",
+                "details"
+            ]
+        },
+        "text_treatment": {
+            "headings": "uppercase or title case, bold",
+            "body_text": "sentence case, generous line spacing",
+            "emphasis": "color highlights instead of italics"
+        }
+    },
+    "layout_style": {
+        "structure": "modular, section-based",
+        "alignment": [
+            "left aligned text",
+            "centered headlines"
+        ],
+        "spacing": "airy, generous white space",
+        "visual_flow": "top to bottom with clear content blocks"
+    },
+    "iconography": {
+        "style": "outline icons with rounded edges",
+        "stroke_weight": "medium",
+        "colors": [
+            "blue",
+            "yellow",
+            "orange"
+        ]
+    },
+    "illustration_elements": {
+        "style": "flat vector, playful, minimal",
+        "decorations": [
+            "abstract shapes",
+            "rounded blobs",
+            "spark lines",
+            "dotted arrows"
+        ],
+        "usage": "used to guide attention and create energy"
+    },
+    "product_visual_style": {
+        "rendering": "photorealistic product shots",
+        "lighting": "soft studio lighting",
+        "shadows": "soft natural shadows",
+        "background": "clean white or light blue",
+        "angles": [
+            "isometric",
+            "front angled",
+            "top-front"
+        ]
+    },
+    "brand_graphics": {
+        "shapes": "rounded circles and pill shapes",
+        "borders": "soft rounded corners"
+    },
+    "content_guidelines": {
+        "language": "simple English",
+        "sentence_length": "short and clear",
+        "avoid": [
+            "heavy technical jargon",
+            "complex diagrams"
+        ],
+        "focus": [
+            "learning by doing",
+            "problem solving",
+            "future skills",
+            "fun experimentation"
+        ]
+    },
+    "brand_tagline_style": {
+        "tone": "motivational",
+        "examples": [
+            "Make. Break. Repeat.",
+            "Build the Future",
+            "Learn Robotics the Fun Way"
+        ]
+    }
+}
